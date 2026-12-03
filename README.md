@@ -353,16 +353,6 @@ Implemented Double DQN and Prioritized Experience Replay DQN (PER-DQN). Also con
 
 ---
 
-## Acknowledgment
-
-This project was developed as part of **Decision Making in AI (CS 5314)** at the **University of Texas at El Paso**, Fall 2026.
-
-## AI Usage Disclosure
-
-ChatGPT was used to assist with coding structure and ideas, debugging guidance, documentation organization, and polishing the final report. The team was responsible for implementing, integrating, testing, and evaluating the project.
-
----
-
 **Project:** Sunk-Cost-Aware Cyber Deception Using Deep Reinforcement Learning  
 **Institution:** The University of Texas at El Paso  
 **Course:** Decision Making in AI (CS 5314)
