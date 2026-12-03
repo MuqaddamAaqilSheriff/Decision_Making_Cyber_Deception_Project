@@ -1,0 +1,1359 @@
+
+=== Round 1 | DQN oracle | seed=1051 ===
+Training DQN | device=mps | observation_dim=459 | actions=17 | horizon=5 | budget=2 | attacker_types=9
+episode=    1/6000 steps=     5 epsilon=1.000 train_success_last100=0.000 replay=5
+episode=  100/6000 steps=   500 epsilon=0.968 train_success_last100=0.210 replay=500
+episode=  200/6000 steps=  1000 epsilon=0.937 train_success_last100=0.300 replay=1000
+episode=  300/6000 steps=  1500 epsilon=0.905 train_success_last100=0.330 replay=1500
+episode=  400/6000 steps=  2000 epsilon=0.873 train_success_last100=0.250 replay=2000
+episode=  500/6000 steps=  2500 epsilon=0.842 train_success_last100=0.270 replay=2500
+
+DQN evaluation at episode 500
+  random                                  containment=0.040 HIH_entry=0.280 LIHs=1.76
+  rational                                containment=0.160 HIH_entry=0.200 LIHs=1.36
+  weighting                               containment=0.040 HIH_entry=0.040 LIHs=1.52
+  loss_aversion                           containment=0.200 HIH_entry=0.320 LIHs=1.68
+  weighting_loss_aversion                 containment=0.360 HIH_entry=0.480 LIHs=1.88
+  investment                              containment=0.720 HIH_entry=0.720 LIHs=2.00
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=2.00
+  loss_aversion_investment                containment=0.800 HIH_entry=0.800 LIHs=1.96
+  weighting_loss_aversion_investment      containment=0.880 HIH_entry=0.880 LIHs=1.96
+  Overall containment: 0.467
+  Saved best checkpoint: psro_results_full/round_01/dqn/best_dqn.pt
+episode=  600/6000 steps=  3000 epsilon=0.810 train_success_last100=0.310 replay=3000
+episode=  700/6000 steps=  3500 epsilon=0.778 train_success_last100=0.290 replay=3500
+episode=  800/6000 steps=  4000 epsilon=0.747 train_success_last100=0.350 replay=4000
+episode=  900/6000 steps=  4500 epsilon=0.715 train_success_last100=0.250 replay=4500
+episode= 1000/6000 steps=  5000 epsilon=0.683 train_success_last100=0.270 replay=5000
+
+DQN evaluation at episode 1000
+  random                                  containment=0.320 HIH_entry=0.520 LIHs=1.96
+  rational                                containment=0.240 HIH_entry=0.520 LIHs=2.00
+  weighting                               containment=0.200 HIH_entry=0.400 LIHs=2.00
+  loss_aversion                           containment=0.200 HIH_entry=0.320 LIHs=1.96
+  weighting_loss_aversion                 containment=0.560 HIH_entry=0.760 LIHs=1.92
+  investment                              containment=0.880 HIH_entry=0.880 LIHs=2.00
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=2.00
+  loss_aversion_investment                containment=0.920 HIH_entry=0.920 LIHs=1.96
+  weighting_loss_aversion_investment      containment=0.920 HIH_entry=0.920 LIHs=2.00
+  Overall containment: 0.582
+  Saved best checkpoint: psro_results_full/round_01/dqn/best_dqn.pt
+episode= 1100/6000 steps=  5500 epsilon=0.652 train_success_last100=0.470 replay=5500
+episode= 1200/6000 steps=  6000 epsilon=0.620 train_success_last100=0.300 replay=6000
+episode= 1300/6000 steps=  6500 epsilon=0.588 train_success_last100=0.360 replay=6500
+episode= 1400/6000 steps=  7000 epsilon=0.557 train_success_last100=0.360 replay=7000
+episode= 1500/6000 steps=  7500 epsilon=0.525 train_success_last100=0.450 replay=7500
+
+DQN evaluation at episode 1500
+  random                                  containment=0.240 HIH_entry=0.520 LIHs=1.88
+  rational                                containment=0.360 HIH_entry=0.480 LIHs=1.68
+  weighting                               containment=0.160 HIH_entry=0.200 LIHs=1.72
+  loss_aversion                           containment=0.080 HIH_entry=0.120 LIHs=1.36
+  weighting_loss_aversion                 containment=0.280 HIH_entry=0.400 LIHs=1.44
+  investment                              containment=0.800 HIH_entry=0.800 LIHs=1.64
+  weighting_investment                    containment=0.920 HIH_entry=0.920 LIHs=1.88
+  loss_aversion_investment                containment=0.920 HIH_entry=0.920 LIHs=1.76
+  weighting_loss_aversion_investment      containment=0.920 HIH_entry=0.920 LIHs=1.96
+  Overall containment: 0.520
+episode= 1600/6000 steps=  8000 epsilon=0.493 train_success_last100=0.450 replay=8000
+episode= 1700/6000 steps=  8500 epsilon=0.462 train_success_last100=0.530 replay=8500
+episode= 1800/6000 steps=  9000 epsilon=0.430 train_success_last100=0.460 replay=9000
+episode= 1900/6000 steps=  9500 epsilon=0.398 train_success_last100=0.530 replay=9500
+episode= 2000/6000 steps= 10000 epsilon=0.367 train_success_last100=0.540 replay=10000
+
+DQN evaluation at episode 2000
+  random                                  containment=0.360 HIH_entry=0.440 LIHs=1.96
+  rational                                containment=0.360 HIH_entry=0.440 LIHs=1.92
+  weighting                               containment=0.400 HIH_entry=0.520 LIHs=1.96
+  loss_aversion                           containment=0.280 HIH_entry=0.360 LIHs=1.96
+  weighting_loss_aversion                 containment=0.520 HIH_entry=0.680 LIHs=1.92
+  investment                              containment=0.880 HIH_entry=0.880 LIHs=1.76
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=1.96
+  loss_aversion_investment                containment=0.920 HIH_entry=0.920 LIHs=1.88
+  weighting_loss_aversion_investment      containment=0.920 HIH_entry=0.920 LIHs=2.00
+  Overall containment: 0.627
+  Saved best checkpoint: psro_results_full/round_01/dqn/best_dqn.pt
+episode= 2100/6000 steps= 10500 epsilon=0.335 train_success_last100=0.460 replay=10500
+episode= 2200/6000 steps= 11000 epsilon=0.303 train_success_last100=0.490 replay=11000
+episode= 2300/6000 steps= 11500 epsilon=0.272 train_success_last100=0.520 replay=11500
+episode= 2400/6000 steps= 12000 epsilon=0.240 train_success_last100=0.570 replay=12000
+episode= 2500/6000 steps= 12500 epsilon=0.208 train_success_last100=0.560 replay=12500
+
+DQN evaluation at episode 2500
+  random                                  containment=0.160 HIH_entry=0.560 LIHs=2.00
+  rational                                containment=0.280 HIH_entry=0.360 LIHs=1.88
+  weighting                               containment=0.240 HIH_entry=0.400 LIHs=1.96
+  loss_aversion                           containment=0.320 HIH_entry=0.440 LIHs=1.80
+  weighting_loss_aversion                 containment=0.440 HIH_entry=0.680 LIHs=1.68
+  investment                              containment=0.960 HIH_entry=0.960 LIHs=1.88
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=2.00
+  loss_aversion_investment                containment=0.920 HIH_entry=0.920 LIHs=1.80
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=1.92
+  Overall containment: 0.591
+episode= 2600/6000 steps= 13000 epsilon=0.177 train_success_last100=0.510 replay=13000
+episode= 2700/6000 steps= 13500 epsilon=0.145 train_success_last100=0.530 replay=13500
+episode= 2800/6000 steps= 14000 epsilon=0.113 train_success_last100=0.530 replay=14000
+episode= 2900/6000 steps= 14500 epsilon=0.082 train_success_last100=0.620 replay=14500
+episode= 3000/6000 steps= 15000 epsilon=0.050 train_success_last100=0.580 replay=15000
+
+DQN evaluation at episode 3000
+  random                                  containment=0.320 HIH_entry=0.560 LIHs=1.96
+  rational                                containment=0.160 HIH_entry=0.400 LIHs=2.00
+  weighting                               containment=0.360 HIH_entry=0.360 LIHs=1.96
+  loss_aversion                           containment=0.320 HIH_entry=0.440 LIHs=1.96
+  weighting_loss_aversion                 containment=0.600 HIH_entry=0.680 LIHs=1.88
+  investment                              containment=0.960 HIH_entry=0.960 LIHs=1.92
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=2.00
+  loss_aversion_investment                containment=1.000 HIH_entry=1.000 LIHs=1.96
+  weighting_loss_aversion_investment      containment=0.960 HIH_entry=0.960 LIHs=2.00
+  Overall containment: 0.631
+  Saved best checkpoint: psro_results_full/round_01/dqn/best_dqn.pt
+episode= 3100/6000 steps= 15500 epsilon=0.050 train_success_last100=0.560 replay=15500
+episode= 3200/6000 steps= 16000 epsilon=0.050 train_success_last100=0.650 replay=16000
+episode= 3300/6000 steps= 16500 epsilon=0.050 train_success_last100=0.600 replay=16500
+episode= 3400/6000 steps= 17000 epsilon=0.050 train_success_last100=0.670 replay=17000
+episode= 3500/6000 steps= 17500 epsilon=0.050 train_success_last100=0.690 replay=17500
+
+DQN evaluation at episode 3500
+  random                                  containment=0.360 HIH_entry=0.640 LIHs=2.00
+  rational                                containment=0.440 HIH_entry=0.480 LIHs=1.92
+  weighting                               containment=0.480 HIH_entry=0.520 LIHs=1.80
+  loss_aversion                           containment=0.480 HIH_entry=0.600 LIHs=1.92
+  weighting_loss_aversion                 containment=0.600 HIH_entry=0.600 LIHs=1.96
+  investment                              containment=0.960 HIH_entry=0.960 LIHs=1.80
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=1.92
+  loss_aversion_investment                containment=1.000 HIH_entry=1.000 LIHs=1.80
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=1.92
+  Overall containment: 0.702
+  Saved best checkpoint: psro_results_full/round_01/dqn/best_dqn.pt
+episode= 3600/6000 steps= 18000 epsilon=0.050 train_success_last100=0.580 replay=18000
+episode= 3700/6000 steps= 18500 epsilon=0.050 train_success_last100=0.660 replay=18500
+episode= 3800/6000 steps= 19000 epsilon=0.050 train_success_last100=0.660 replay=19000
+episode= 3900/6000 steps= 19500 epsilon=0.050 train_success_last100=0.710 replay=19500
+episode= 4000/6000 steps= 20000 epsilon=0.050 train_success_last100=0.760 replay=20000
+
+DQN evaluation at episode 4000
+  random                                  containment=0.520 HIH_entry=0.680 LIHs=2.00
+  rational                                containment=0.320 HIH_entry=0.480 LIHs=2.00
+  weighting                               containment=0.440 HIH_entry=0.560 LIHs=2.00
+  loss_aversion                           containment=0.480 HIH_entry=0.720 LIHs=1.96
+  weighting_loss_aversion                 containment=0.680 HIH_entry=0.840 LIHs=2.00
+  investment                              containment=1.000 HIH_entry=1.000 LIHs=1.88
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=2.00
+  loss_aversion_investment                containment=1.000 HIH_entry=1.000 LIHs=1.92
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=1.92
+  Overall containment: 0.716
+  Saved best checkpoint: psro_results_full/round_01/dqn/best_dqn.pt
+episode= 4100/6000 steps= 20500 epsilon=0.050 train_success_last100=0.730 replay=20000
+episode= 4200/6000 steps= 21000 epsilon=0.050 train_success_last100=0.710 replay=20000
+episode= 4300/6000 steps= 21500 epsilon=0.050 train_success_last100=0.660 replay=20000
+episode= 4400/6000 steps= 22000 epsilon=0.050 train_success_last100=0.670 replay=20000
+episode= 4500/6000 steps= 22500 epsilon=0.050 train_success_last100=0.760 replay=20000
+
+DQN evaluation at episode 4500
+  random                                  containment=0.240 HIH_entry=0.480 LIHs=1.96
+  rational                                containment=0.560 HIH_entry=0.640 LIHs=1.80
+  weighting                               containment=0.360 HIH_entry=0.400 LIHs=1.96
+  loss_aversion                           containment=0.480 HIH_entry=0.640 LIHs=1.88
+  weighting_loss_aversion                 containment=0.800 HIH_entry=0.840 LIHs=1.96
+  investment                              containment=1.000 HIH_entry=1.000 LIHs=1.68
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=1.76
+  loss_aversion_investment                containment=1.000 HIH_entry=1.000 LIHs=1.56
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=1.72
+  Overall containment: 0.716
+episode= 4600/6000 steps= 23000 epsilon=0.050 train_success_last100=0.680 replay=20000
+episode= 4700/6000 steps= 23500 epsilon=0.050 train_success_last100=0.730 replay=20000
+episode= 4800/6000 steps= 24000 epsilon=0.050 train_success_last100=0.780 replay=20000
+episode= 4900/6000 steps= 24500 epsilon=0.050 train_success_last100=0.720 replay=20000
+episode= 5000/6000 steps= 25000 epsilon=0.050 train_success_last100=0.770 replay=20000
+
+DQN evaluation at episode 5000
+  random                                  containment=0.400 HIH_entry=0.600 LIHs=2.00
+  rational                                containment=0.480 HIH_entry=0.560 LIHs=1.92
+  weighting                               containment=0.560 HIH_entry=0.640 LIHs=1.96
+  loss_aversion                           containment=0.360 HIH_entry=0.560 LIHs=1.92
+  weighting_loss_aversion                 containment=0.640 HIH_entry=0.720 LIHs=1.96
+  investment                              containment=1.000 HIH_entry=1.000 LIHs=1.40
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=1.56
+  loss_aversion_investment                containment=1.000 HIH_entry=1.000 LIHs=1.48
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=1.52
+  Overall containment: 0.716
+episode= 5100/6000 steps= 25500 epsilon=0.050 train_success_last100=0.730 replay=20000
+episode= 5200/6000 steps= 26000 epsilon=0.050 train_success_last100=0.700 replay=20000
+episode= 5300/6000 steps= 26500 epsilon=0.050 train_success_last100=0.730 replay=20000
+episode= 5400/6000 steps= 27000 epsilon=0.050 train_success_last100=0.720 replay=20000
+episode= 5500/6000 steps= 27500 epsilon=0.050 train_success_last100=0.670 replay=20000
+
+DQN evaluation at episode 5500
+  random                                  containment=0.560 HIH_entry=0.760 LIHs=2.00
+  rational                                containment=0.360 HIH_entry=0.440 LIHs=2.00
+  weighting                               containment=0.320 HIH_entry=0.480 LIHs=2.00
+  loss_aversion                           containment=0.360 HIH_entry=0.520 LIHs=2.00
+  weighting_loss_aversion                 containment=0.600 HIH_entry=0.800 LIHs=1.96
+  investment                              containment=1.000 HIH_entry=1.000 LIHs=1.92
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=2.00
+  loss_aversion_investment                containment=1.000 HIH_entry=1.000 LIHs=1.92
+  weighting_loss_aversion_investment      containment=0.960 HIH_entry=0.960 LIHs=2.00
+  Overall containment: 0.684
+episode= 5600/6000 steps= 28000 epsilon=0.050 train_success_last100=0.670 replay=20000
+episode= 5700/6000 steps= 28500 epsilon=0.050 train_success_last100=0.660 replay=20000
+episode= 5800/6000 steps= 29000 epsilon=0.050 train_success_last100=0.730 replay=20000
+episode= 5900/6000 steps= 29500 epsilon=0.050 train_success_last100=0.660 replay=20000
+episode= 6000/6000 steps= 30000 epsilon=0.050 train_success_last100=0.740 replay=20000
+
+DQN evaluation at episode 6000
+  random                                  containment=0.320 HIH_entry=0.640 LIHs=2.00
+  rational                                containment=0.600 HIH_entry=0.600 LIHs=1.76
+  weighting                               containment=0.400 HIH_entry=0.520 LIHs=1.84
+  loss_aversion                           containment=0.320 HIH_entry=0.440 LIHs=1.84
+  weighting_loss_aversion                 containment=0.720 HIH_entry=0.720 LIHs=1.88
+  investment                              containment=0.960 HIH_entry=0.960 LIHs=1.76
+  weighting_investment                    containment=0.920 HIH_entry=0.920 LIHs=1.96
+  loss_aversion_investment                containment=0.920 HIH_entry=0.920 LIHs=2.00
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=1.92
+  Overall containment: 0.684
+
+Training complete. Best: psro_results_full/round_01/dqn/best_dqn.pt; Final: psro_results_full/round_01/dqn/final_dqn.pt
+
+=== Round 1 | DDQN oracle | seed=101051 ===
+Training DDQN | device=mps | observation_dim=459 | actions=17 | horizon=5 | budget=2 | attacker_types=9
+episode=    1/6000 steps=     5 epsilon=1.000 train_success_last100=0.000 replay=5
+episode=  100/6000 steps=   500 epsilon=0.968 train_success_last100=0.170 replay=500
+episode=  200/6000 steps=  1000 epsilon=0.937 train_success_last100=0.240 replay=1000
+episode=  300/6000 steps=  1500 epsilon=0.905 train_success_last100=0.240 replay=1500
+episode=  400/6000 steps=  2000 epsilon=0.873 train_success_last100=0.240 replay=2000
+episode=  500/6000 steps=  2500 epsilon=0.842 train_success_last100=0.200 replay=2500
+
+DDQN evaluation at episode 500
+  random                                  containment=0.200 HIH_entry=0.440 LIHs=2.00
+  rational                                containment=0.240 HIH_entry=0.400 LIHs=1.96
+  weighting                               containment=0.240 HIH_entry=0.280 LIHs=1.96
+  loss_aversion                           containment=0.120 HIH_entry=0.400 LIHs=2.00
+  weighting_loss_aversion                 containment=0.320 HIH_entry=0.680 LIHs=2.00
+  investment                              containment=0.720 HIH_entry=0.720 LIHs=2.00
+  weighting_investment                    containment=0.840 HIH_entry=0.840 LIHs=2.00
+  loss_aversion_investment                containment=0.800 HIH_entry=0.800 LIHs=2.00
+  weighting_loss_aversion_investment      containment=0.960 HIH_entry=0.960 LIHs=2.00
+  Overall containment: 0.493
+  Saved best checkpoint: psro_results_full/round_01/ddqn/best_ddqn.pt
+episode=  600/6000 steps=  3000 epsilon=0.810 train_success_last100=0.320 replay=3000
+episode=  700/6000 steps=  3500 epsilon=0.778 train_success_last100=0.360 replay=3500
+episode=  800/6000 steps=  4000 epsilon=0.747 train_success_last100=0.290 replay=4000
+episode=  900/6000 steps=  4500 epsilon=0.715 train_success_last100=0.330 replay=4500
+episode= 1000/6000 steps=  5000 epsilon=0.683 train_success_last100=0.290 replay=5000
+
+DDQN evaluation at episode 1000
+  random                                  containment=0.400 HIH_entry=0.480 LIHs=1.84
+  rational                                containment=0.160 HIH_entry=0.280 LIHs=1.64
+  weighting                               containment=0.240 HIH_entry=0.240 LIHs=1.92
+  loss_aversion                           containment=0.360 HIH_entry=0.400 LIHs=1.92
+  weighting_loss_aversion                 containment=0.160 HIH_entry=0.600 LIHs=2.00
+  investment                              containment=0.760 HIH_entry=0.760 LIHs=1.96
+  weighting_investment                    containment=0.840 HIH_entry=0.840 LIHs=1.88
+  loss_aversion_investment                containment=0.880 HIH_entry=0.880 LIHs=2.00
+  weighting_loss_aversion_investment      containment=0.960 HIH_entry=0.960 LIHs=2.00
+  Overall containment: 0.529
+  Saved best checkpoint: psro_results_full/round_01/ddqn/best_ddqn.pt
+episode= 1100/6000 steps=  5500 epsilon=0.652 train_success_last100=0.400 replay=5500
+episode= 1200/6000 steps=  6000 epsilon=0.620 train_success_last100=0.480 replay=6000
+episode= 1300/6000 steps=  6500 epsilon=0.588 train_success_last100=0.390 replay=6500
+episode= 1400/6000 steps=  7000 epsilon=0.557 train_success_last100=0.400 replay=7000
+episode= 1500/6000 steps=  7500 epsilon=0.525 train_success_last100=0.480 replay=7500
+
+DDQN evaluation at episode 1500
+  random                                  containment=0.480 HIH_entry=0.640 LIHs=1.96
+  rational                                containment=0.200 HIH_entry=0.480 LIHs=2.00
+  weighting                               containment=0.440 HIH_entry=0.520 LIHs=1.92
+  loss_aversion                           containment=0.360 HIH_entry=0.440 LIHs=1.92
+  weighting_loss_aversion                 containment=0.360 HIH_entry=0.640 LIHs=1.96
+  investment                              containment=0.760 HIH_entry=0.760 LIHs=2.00
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=2.00
+  loss_aversion_investment                containment=0.840 HIH_entry=0.840 LIHs=2.00
+  weighting_loss_aversion_investment      containment=0.960 HIH_entry=0.960 LIHs=2.00
+  Overall containment: 0.600
+  Saved best checkpoint: psro_results_full/round_01/ddqn/best_ddqn.pt
+episode= 1600/6000 steps=  8000 epsilon=0.493 train_success_last100=0.460 replay=8000
+episode= 1700/6000 steps=  8500 epsilon=0.462 train_success_last100=0.350 replay=8500
+episode= 1800/6000 steps=  9000 epsilon=0.430 train_success_last100=0.460 replay=9000
+episode= 1900/6000 steps=  9500 epsilon=0.398 train_success_last100=0.400 replay=9500
+episode= 2000/6000 steps= 10000 epsilon=0.367 train_success_last100=0.500 replay=10000
+
+DDQN evaluation at episode 2000
+  random                                  containment=0.400 HIH_entry=0.520 LIHs=1.96
+  rational                                containment=0.160 HIH_entry=0.320 LIHs=1.92
+  weighting                               containment=0.520 HIH_entry=0.600 LIHs=1.96
+  loss_aversion                           containment=0.400 HIH_entry=0.600 LIHs=2.00
+  weighting_loss_aversion                 containment=0.560 HIH_entry=0.560 LIHs=2.00
+  investment                              containment=0.840 HIH_entry=0.840 LIHs=2.00
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=1.92
+  loss_aversion_investment                containment=0.880 HIH_entry=0.880 LIHs=1.92
+  weighting_loss_aversion_investment      containment=0.960 HIH_entry=0.960 LIHs=2.00
+  Overall containment: 0.636
+  Saved best checkpoint: psro_results_full/round_01/ddqn/best_ddqn.pt
+episode= 2100/6000 steps= 10500 epsilon=0.335 train_success_last100=0.470 replay=10500
+episode= 2200/6000 steps= 11000 epsilon=0.303 train_success_last100=0.610 replay=11000
+episode= 2300/6000 steps= 11500 epsilon=0.272 train_success_last100=0.540 replay=11500
+episode= 2400/6000 steps= 12000 epsilon=0.240 train_success_last100=0.610 replay=12000
+episode= 2500/6000 steps= 12500 epsilon=0.208 train_success_last100=0.580 replay=12500
+
+DDQN evaluation at episode 2500
+  random                                  containment=0.400 HIH_entry=0.600 LIHs=1.76
+  rational                                containment=0.200 HIH_entry=0.280 LIHs=1.88
+  weighting                               containment=0.720 HIH_entry=0.800 LIHs=2.00
+  loss_aversion                           containment=0.360 HIH_entry=0.440 LIHs=1.92
+  weighting_loss_aversion                 containment=0.520 HIH_entry=0.680 LIHs=1.96
+  investment                              containment=0.880 HIH_entry=0.880 LIHs=2.00
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=1.96
+  loss_aversion_investment                containment=0.880 HIH_entry=0.880 LIHs=1.96
+  weighting_loss_aversion_investment      containment=0.960 HIH_entry=0.960 LIHs=2.00
+  Overall containment: 0.658
+  Saved best checkpoint: psro_results_full/round_01/ddqn/best_ddqn.pt
+episode= 2600/6000 steps= 13000 epsilon=0.177 train_success_last100=0.570 replay=13000
+episode= 2700/6000 steps= 13500 epsilon=0.145 train_success_last100=0.620 replay=13500
+episode= 2800/6000 steps= 14000 epsilon=0.113 train_success_last100=0.640 replay=14000
+episode= 2900/6000 steps= 14500 epsilon=0.082 train_success_last100=0.590 replay=14500
+episode= 3000/6000 steps= 15000 epsilon=0.050 train_success_last100=0.610 replay=15000
+
+DDQN evaluation at episode 3000
+  random                                  containment=0.480 HIH_entry=0.600 LIHs=2.00
+  rational                                containment=0.320 HIH_entry=0.520 LIHs=2.00
+  weighting                               containment=0.680 HIH_entry=0.760 LIHs=1.92
+  loss_aversion                           containment=0.280 HIH_entry=0.480 LIHs=1.96
+  weighting_loss_aversion                 containment=0.560 HIH_entry=0.640 LIHs=2.00
+  investment                              containment=0.840 HIH_entry=0.840 LIHs=2.00
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=2.00
+  loss_aversion_investment                containment=0.880 HIH_entry=0.880 LIHs=2.00
+  weighting_loss_aversion_investment      containment=0.960 HIH_entry=0.960 LIHs=2.00
+  Overall containment: 0.667
+  Saved best checkpoint: psro_results_full/round_01/ddqn/best_ddqn.pt
+episode= 3100/6000 steps= 15500 epsilon=0.050 train_success_last100=0.690 replay=15500
+episode= 3200/6000 steps= 16000 epsilon=0.050 train_success_last100=0.580 replay=16000
+episode= 3300/6000 steps= 16500 epsilon=0.050 train_success_last100=0.660 replay=16500
+episode= 3400/6000 steps= 17000 epsilon=0.050 train_success_last100=0.610 replay=17000
+episode= 3500/6000 steps= 17500 epsilon=0.050 train_success_last100=0.660 replay=17500
+
+DDQN evaluation at episode 3500
+  random                                  containment=0.680 HIH_entry=0.680 LIHs=1.96
+  rational                                containment=0.160 HIH_entry=0.320 LIHs=1.96
+  weighting                               containment=0.640 HIH_entry=0.680 LIHs=1.96
+  loss_aversion                           containment=0.320 HIH_entry=0.400 LIHs=2.00
+  weighting_loss_aversion                 containment=0.560 HIH_entry=0.680 LIHs=2.00
+  investment                              containment=0.840 HIH_entry=0.840 LIHs=2.00
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=2.00
+  loss_aversion_investment                containment=0.880 HIH_entry=0.880 LIHs=2.00
+  weighting_loss_aversion_investment      containment=0.960 HIH_entry=0.960 LIHs=2.00
+  Overall containment: 0.671
+  Saved best checkpoint: psro_results_full/round_01/ddqn/best_ddqn.pt
+episode= 3600/6000 steps= 18000 epsilon=0.050 train_success_last100=0.720 replay=18000
+episode= 3700/6000 steps= 18500 epsilon=0.050 train_success_last100=0.660 replay=18500
+episode= 3800/6000 steps= 19000 epsilon=0.050 train_success_last100=0.660 replay=19000
+episode= 3900/6000 steps= 19500 epsilon=0.050 train_success_last100=0.610 replay=19500
+episode= 4000/6000 steps= 20000 epsilon=0.050 train_success_last100=0.720 replay=20000
+
+DDQN evaluation at episode 4000
+  random                                  containment=0.440 HIH_entry=0.600 LIHs=2.00
+  rational                                containment=0.320 HIH_entry=0.480 LIHs=2.00
+  weighting                               containment=0.560 HIH_entry=0.600 LIHs=2.00
+  loss_aversion                           containment=0.480 HIH_entry=0.520 LIHs=2.00
+  weighting_loss_aversion                 containment=0.600 HIH_entry=0.640 LIHs=1.96
+  investment                              containment=0.880 HIH_entry=0.880 LIHs=2.00
+  weighting_investment                    containment=0.960 HIH_entry=0.960 LIHs=1.80
+  loss_aversion_investment                containment=0.920 HIH_entry=0.920 LIHs=1.96
+  weighting_loss_aversion_investment      containment=0.920 HIH_entry=0.920 LIHs=1.96
+  Overall containment: 0.676
+  Saved best checkpoint: psro_results_full/round_01/ddqn/best_ddqn.pt
+episode= 4100/6000 steps= 20500 epsilon=0.050 train_success_last100=0.620 replay=20000
+episode= 4200/6000 steps= 21000 epsilon=0.050 train_success_last100=0.680 replay=20000
+episode= 4300/6000 steps= 21500 epsilon=0.050 train_success_last100=0.650 replay=20000
+episode= 4400/6000 steps= 22000 epsilon=0.050 train_success_last100=0.690 replay=20000
+episode= 4500/6000 steps= 22500 epsilon=0.050 train_success_last100=0.730 replay=20000
+
+DDQN evaluation at episode 4500
+  random                                  containment=0.480 HIH_entry=0.600 LIHs=1.96
+  rational                                containment=0.440 HIH_entry=0.600 LIHs=2.00
+  weighting                               containment=0.480 HIH_entry=0.560 LIHs=1.92
+  loss_aversion                           containment=0.320 HIH_entry=0.440 LIHs=1.96
+  weighting_loss_aversion                 containment=0.640 HIH_entry=0.680 LIHs=2.00
+  investment                              containment=0.880 HIH_entry=0.880 LIHs=2.00
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=2.00
+  loss_aversion_investment                containment=0.880 HIH_entry=0.880 LIHs=2.00
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=2.00
+  Overall containment: 0.680
+  Saved best checkpoint: psro_results_full/round_01/ddqn/best_ddqn.pt
+episode= 4600/6000 steps= 23000 epsilon=0.050 train_success_last100=0.700 replay=20000
+episode= 4700/6000 steps= 23500 epsilon=0.050 train_success_last100=0.660 replay=20000
+episode= 4800/6000 steps= 24000 epsilon=0.050 train_success_last100=0.720 replay=20000
+episode= 4900/6000 steps= 24500 epsilon=0.050 train_success_last100=0.690 replay=20000
+episode= 5000/6000 steps= 25000 epsilon=0.050 train_success_last100=0.660 replay=20000
+
+DDQN evaluation at episode 5000
+  random                                  containment=0.480 HIH_entry=0.560 LIHs=1.88
+  rational                                containment=0.280 HIH_entry=0.400 LIHs=1.84
+  weighting                               containment=0.480 HIH_entry=0.560 LIHs=1.96
+  loss_aversion                           containment=0.440 HIH_entry=0.560 LIHs=2.00
+  weighting_loss_aversion                 containment=0.640 HIH_entry=0.640 LIHs=1.96
+  investment                              containment=0.840 HIH_entry=0.840 LIHs=1.96
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=1.96
+  loss_aversion_investment                containment=0.960 HIH_entry=0.960 LIHs=1.96
+  weighting_loss_aversion_investment      containment=0.960 HIH_entry=0.960 LIHs=2.00
+  Overall containment: 0.676
+episode= 5100/6000 steps= 25500 epsilon=0.050 train_success_last100=0.680 replay=20000
+episode= 5200/6000 steps= 26000 epsilon=0.050 train_success_last100=0.720 replay=20000
+episode= 5300/6000 steps= 26500 epsilon=0.050 train_success_last100=0.620 replay=20000
+episode= 5400/6000 steps= 27000 epsilon=0.050 train_success_last100=0.640 replay=20000
+episode= 5500/6000 steps= 27500 epsilon=0.050 train_success_last100=0.670 replay=20000
+
+DDQN evaluation at episode 5500
+  random                                  containment=0.280 HIH_entry=0.360 LIHs=1.96
+  rational                                containment=0.280 HIH_entry=0.360 LIHs=2.00
+  weighting                               containment=0.560 HIH_entry=0.600 LIHs=1.96
+  loss_aversion                           containment=0.520 HIH_entry=0.600 LIHs=2.00
+  weighting_loss_aversion                 containment=0.680 HIH_entry=0.720 LIHs=2.00
+  investment                              containment=0.840 HIH_entry=0.840 LIHs=1.84
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=1.96
+  loss_aversion_investment                containment=0.920 HIH_entry=0.920 LIHs=1.88
+  weighting_loss_aversion_investment      containment=0.960 HIH_entry=0.960 LIHs=1.92
+  Overall containment: 0.671
+episode= 5600/6000 steps= 28000 epsilon=0.050 train_success_last100=0.620 replay=20000
+episode= 5700/6000 steps= 28500 epsilon=0.050 train_success_last100=0.670 replay=20000
+episode= 5800/6000 steps= 29000 epsilon=0.050 train_success_last100=0.690 replay=20000
+episode= 5900/6000 steps= 29500 epsilon=0.050 train_success_last100=0.670 replay=20000
+episode= 6000/6000 steps= 30000 epsilon=0.050 train_success_last100=0.730 replay=20000
+
+DDQN evaluation at episode 6000
+  random                                  containment=0.720 HIH_entry=0.720 LIHs=2.00
+  rational                                containment=0.240 HIH_entry=0.360 LIHs=2.00
+  weighting                               containment=0.480 HIH_entry=0.520 LIHs=2.00
+  loss_aversion                           containment=0.520 HIH_entry=0.520 LIHs=2.00
+  weighting_loss_aversion                 containment=0.680 HIH_entry=0.720 LIHs=2.00
+  investment                              containment=0.960 HIH_entry=0.960 LIHs=2.00
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=2.00
+  loss_aversion_investment                containment=0.920 HIH_entry=0.920 LIHs=2.00
+  weighting_loss_aversion_investment      containment=0.960 HIH_entry=0.960 LIHs=1.96
+  Overall containment: 0.720
+  Saved best checkpoint: psro_results_full/round_01/ddqn/best_ddqn.pt
+
+Training complete. Best: psro_results_full/round_01/ddqn/best_ddqn.pt; Final: psro_results_full/round_01/ddqn/final_ddqn.pt
+
+=== Round 1 | PDQN oracle | seed=201051 ===
+Training PDQN | device=mps | observation_dim=459 | actions=17 | horizon=5 | budget=2 | attacker_types=9
+episode=    1/6000 steps=     5 epsilon=1.000 train_success_last100=0.000 replay=5
+episode=  100/6000 steps=   500 epsilon=0.968 train_success_last100=0.280 replay=500
+episode=  200/6000 steps=  1000 epsilon=0.937 train_success_last100=0.200 replay=1000
+episode=  300/6000 steps=  1500 epsilon=0.905 train_success_last100=0.320 replay=1500
+episode=  400/6000 steps=  2000 epsilon=0.873 train_success_last100=0.260 replay=2000
+episode=  500/6000 steps=  2500 epsilon=0.842 train_success_last100=0.320 replay=2500
+
+PDQN evaluation at episode 500
+  random                                  containment=0.320 HIH_entry=0.440 LIHs=1.64
+  rational                                containment=0.120 HIH_entry=0.360 LIHs=2.00
+  weighting                               containment=0.400 HIH_entry=0.680 LIHs=2.00
+  loss_aversion                           containment=0.520 HIH_entry=0.720 LIHs=1.96
+  weighting_loss_aversion                 containment=0.240 HIH_entry=0.280 LIHs=2.00
+  investment                              containment=0.680 HIH_entry=0.680 LIHs=2.00
+  weighting_investment                    containment=0.920 HIH_entry=0.920 LIHs=2.00
+  loss_aversion_investment                containment=0.800 HIH_entry=0.800 LIHs=2.00
+  weighting_loss_aversion_investment      containment=0.920 HIH_entry=0.920 LIHs=2.00
+  Overall containment: 0.547
+  Saved best checkpoint: psro_results_full/round_01/pdqn/best_pdqn.pt
+episode=  600/6000 steps=  3000 epsilon=0.810 train_success_last100=0.330 replay=3000
+episode=  700/6000 steps=  3500 epsilon=0.778 train_success_last100=0.330 replay=3500
+episode=  800/6000 steps=  4000 epsilon=0.747 train_success_last100=0.340 replay=4000
+episode=  900/6000 steps=  4500 epsilon=0.715 train_success_last100=0.390 replay=4500
+episode= 1000/6000 steps=  5000 epsilon=0.683 train_success_last100=0.300 replay=5000
+
+PDQN evaluation at episode 1000
+  random                                  containment=0.400 HIH_entry=0.560 LIHs=1.40
+  rational                                containment=0.080 HIH_entry=0.240 LIHs=1.92
+  weighting                               containment=0.360 HIH_entry=0.480 LIHs=1.84
+  loss_aversion                           containment=0.320 HIH_entry=0.440 LIHs=1.92
+  weighting_loss_aversion                 containment=0.400 HIH_entry=0.440 LIHs=1.88
+  investment                              containment=0.880 HIH_entry=0.880 LIHs=2.00
+  weighting_investment                    containment=0.920 HIH_entry=0.920 LIHs=1.96
+  loss_aversion_investment                containment=0.840 HIH_entry=0.840 LIHs=1.92
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=2.00
+  Overall containment: 0.578
+  Saved best checkpoint: psro_results_full/round_01/pdqn/best_pdqn.pt
+episode= 1100/6000 steps=  5500 epsilon=0.652 train_success_last100=0.480 replay=5500
+episode= 1200/6000 steps=  6000 epsilon=0.620 train_success_last100=0.290 replay=6000
+episode= 1300/6000 steps=  6500 epsilon=0.588 train_success_last100=0.410 replay=6500
+episode= 1400/6000 steps=  7000 epsilon=0.557 train_success_last100=0.420 replay=7000
+episode= 1500/6000 steps=  7500 epsilon=0.525 train_success_last100=0.420 replay=7500
+
+PDQN evaluation at episode 1500
+  random                                  containment=0.680 HIH_entry=0.800 LIHs=2.00
+  rational                                containment=0.320 HIH_entry=0.480 LIHs=1.96
+  weighting                               containment=0.200 HIH_entry=0.320 LIHs=2.00
+  loss_aversion                           containment=0.240 HIH_entry=0.320 LIHs=2.00
+  weighting_loss_aversion                 containment=0.680 HIH_entry=0.680 LIHs=2.00
+  investment                              containment=0.960 HIH_entry=0.960 LIHs=1.76
+  weighting_investment                    containment=0.960 HIH_entry=0.960 LIHs=1.76
+  loss_aversion_investment                containment=0.880 HIH_entry=0.880 LIHs=1.88
+  weighting_loss_aversion_investment      containment=0.920 HIH_entry=0.920 LIHs=1.88
+  Overall containment: 0.649
+  Saved best checkpoint: psro_results_full/round_01/pdqn/best_pdqn.pt
+episode= 1600/6000 steps=  8000 epsilon=0.493 train_success_last100=0.410 replay=8000
+episode= 1700/6000 steps=  8500 epsilon=0.462 train_success_last100=0.460 replay=8500
+episode= 1800/6000 steps=  9000 epsilon=0.430 train_success_last100=0.420 replay=9000
+episode= 1900/6000 steps=  9500 epsilon=0.398 train_success_last100=0.480 replay=9500
+episode= 2000/6000 steps= 10000 epsilon=0.367 train_success_last100=0.470 replay=10000
+
+PDQN evaluation at episode 2000
+  random                                  containment=0.360 HIH_entry=0.400 LIHs=1.88
+  rational                                containment=0.160 HIH_entry=0.240 LIHs=1.88
+  weighting                               containment=0.360 HIH_entry=0.400 LIHs=2.00
+  loss_aversion                           containment=0.160 HIH_entry=0.160 LIHs=1.88
+  weighting_loss_aversion                 containment=0.480 HIH_entry=0.480 LIHs=1.92
+  investment                              containment=0.920 HIH_entry=0.920 LIHs=1.96
+  weighting_investment                    containment=0.960 HIH_entry=0.960 LIHs=1.96
+  loss_aversion_investment                containment=0.920 HIH_entry=0.920 LIHs=2.00
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=1.96
+  Overall containment: 0.591
+episode= 2100/6000 steps= 10500 epsilon=0.335 train_success_last100=0.500 replay=10500
+episode= 2200/6000 steps= 11000 epsilon=0.303 train_success_last100=0.490 replay=11000
+episode= 2300/6000 steps= 11500 epsilon=0.272 train_success_last100=0.520 replay=11500
+episode= 2400/6000 steps= 12000 epsilon=0.240 train_success_last100=0.510 replay=12000
+episode= 2500/6000 steps= 12500 epsilon=0.208 train_success_last100=0.520 replay=12500
+
+PDQN evaluation at episode 2500
+  random                                  containment=0.320 HIH_entry=0.360 LIHs=1.76
+  rational                                containment=0.080 HIH_entry=0.120 LIHs=1.68
+  weighting                               containment=0.320 HIH_entry=0.360 LIHs=2.00
+  loss_aversion                           containment=0.280 HIH_entry=0.320 LIHs=1.60
+  weighting_loss_aversion                 containment=0.480 HIH_entry=0.480 LIHs=1.76
+  investment                              containment=0.960 HIH_entry=0.960 LIHs=2.00
+  weighting_investment                    containment=0.960 HIH_entry=0.960 LIHs=1.88
+  loss_aversion_investment                containment=0.920 HIH_entry=0.920 LIHs=2.00
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=1.84
+  Overall containment: 0.591
+episode= 2600/6000 steps= 13000 epsilon=0.177 train_success_last100=0.620 replay=13000
+episode= 2700/6000 steps= 13500 epsilon=0.145 train_success_last100=0.650 replay=13500
+episode= 2800/6000 steps= 14000 epsilon=0.113 train_success_last100=0.560 replay=14000
+episode= 2900/6000 steps= 14500 epsilon=0.082 train_success_last100=0.600 replay=14500
+episode= 3000/6000 steps= 15000 epsilon=0.050 train_success_last100=0.650 replay=15000
+
+PDQN evaluation at episode 3000
+  random                                  containment=0.200 HIH_entry=0.320 LIHs=1.76
+  rational                                containment=0.200 HIH_entry=0.320 LIHs=1.96
+  weighting                               containment=0.200 HIH_entry=0.520 LIHs=2.00
+  loss_aversion                           containment=0.360 HIH_entry=0.440 LIHs=1.92
+  weighting_loss_aversion                 containment=0.480 HIH_entry=0.520 LIHs=1.84
+  investment                              containment=0.960 HIH_entry=0.960 LIHs=2.00
+  weighting_investment                    containment=0.960 HIH_entry=0.960 LIHs=1.96
+  loss_aversion_investment                containment=0.920 HIH_entry=0.920 LIHs=2.00
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=2.00
+  Overall containment: 0.587
+episode= 3100/6000 steps= 15500 epsilon=0.050 train_success_last100=0.600 replay=15500
+episode= 3200/6000 steps= 16000 epsilon=0.050 train_success_last100=0.650 replay=16000
+episode= 3300/6000 steps= 16500 epsilon=0.050 train_success_last100=0.630 replay=16500
+episode= 3400/6000 steps= 17000 epsilon=0.050 train_success_last100=0.620 replay=17000
+episode= 3500/6000 steps= 17500 epsilon=0.050 train_success_last100=0.620 replay=17500
+
+PDQN evaluation at episode 3500
+  random                                  containment=0.520 HIH_entry=0.600 LIHs=2.00
+  rational                                containment=0.240 HIH_entry=0.240 LIHs=1.84
+  weighting                               containment=0.440 HIH_entry=0.520 LIHs=2.00
+  loss_aversion                           containment=0.360 HIH_entry=0.400 LIHs=1.84
+  weighting_loss_aversion                 containment=0.560 HIH_entry=0.600 LIHs=1.76
+  investment                              containment=0.960 HIH_entry=0.960 LIHs=1.84
+  weighting_investment                    containment=0.960 HIH_entry=0.960 LIHs=1.80
+  loss_aversion_investment                containment=0.920 HIH_entry=0.920 LIHs=1.96
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=1.88
+  Overall containment: 0.662
+  Saved best checkpoint: psro_results_full/round_01/pdqn/best_pdqn.pt
+episode= 3600/6000 steps= 18000 epsilon=0.050 train_success_last100=0.570 replay=18000
+episode= 3700/6000 steps= 18500 epsilon=0.050 train_success_last100=0.620 replay=18500
+episode= 3800/6000 steps= 19000 epsilon=0.050 train_success_last100=0.710 replay=19000
+episode= 3900/6000 steps= 19500 epsilon=0.050 train_success_last100=0.690 replay=19500
+episode= 4000/6000 steps= 20000 epsilon=0.050 train_success_last100=0.710 replay=20000
+
+PDQN evaluation at episode 4000
+  random                                  containment=0.560 HIH_entry=0.720 LIHs=2.00
+  rational                                containment=0.320 HIH_entry=0.360 LIHs=1.72
+  weighting                               containment=0.560 HIH_entry=0.600 LIHs=1.76
+  loss_aversion                           containment=0.560 HIH_entry=0.680 LIHs=1.88
+  weighting_loss_aversion                 containment=0.560 HIH_entry=0.600 LIHs=1.80
+  investment                              containment=1.000 HIH_entry=1.000 LIHs=1.88
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=1.96
+  loss_aversion_investment                containment=0.960 HIH_entry=0.960 LIHs=1.92
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=2.00
+  Overall containment: 0.724
+  Saved best checkpoint: psro_results_full/round_01/pdqn/best_pdqn.pt
+episode= 4100/6000 steps= 20500 epsilon=0.050 train_success_last100=0.670 replay=20000
+episode= 4200/6000 steps= 21000 epsilon=0.050 train_success_last100=0.710 replay=20000
+episode= 4300/6000 steps= 21500 epsilon=0.050 train_success_last100=0.700 replay=20000
+episode= 4400/6000 steps= 22000 epsilon=0.050 train_success_last100=0.760 replay=20000
+episode= 4500/6000 steps= 22500 epsilon=0.050 train_success_last100=0.660 replay=20000
+
+PDQN evaluation at episode 4500
+  random                                  containment=0.440 HIH_entry=0.520 LIHs=1.96
+  rational                                containment=0.240 HIH_entry=0.280 LIHs=1.76
+  weighting                               containment=0.480 HIH_entry=0.520 LIHs=1.84
+  loss_aversion                           containment=0.440 HIH_entry=0.640 LIHs=2.00
+  weighting_loss_aversion                 containment=0.480 HIH_entry=0.640 LIHs=2.00
+  investment                              containment=0.960 HIH_entry=0.960 LIHs=2.00
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=1.96
+  loss_aversion_investment                containment=0.960 HIH_entry=0.960 LIHs=2.00
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=2.00
+  Overall containment: 0.667
+episode= 4600/6000 steps= 23000 epsilon=0.050 train_success_last100=0.650 replay=20000
+episode= 4700/6000 steps= 23500 epsilon=0.050 train_success_last100=0.700 replay=20000
+episode= 4800/6000 steps= 24000 epsilon=0.050 train_success_last100=0.670 replay=20000
+episode= 4900/6000 steps= 24500 epsilon=0.050 train_success_last100=0.720 replay=20000
+episode= 5000/6000 steps= 25000 epsilon=0.050 train_success_last100=0.700 replay=20000
+
+PDQN evaluation at episode 5000
+  random                                  containment=0.480 HIH_entry=0.600 LIHs=1.88
+  rational                                containment=0.280 HIH_entry=0.320 LIHs=1.80
+  weighting                               containment=0.600 HIH_entry=0.680 LIHs=2.00
+  loss_aversion                           containment=0.520 HIH_entry=0.640 LIHs=1.92
+  weighting_loss_aversion                 containment=0.640 HIH_entry=0.800 LIHs=1.96
+  investment                              containment=1.000 HIH_entry=1.000 LIHs=1.96
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=1.92
+  loss_aversion_investment                containment=0.960 HIH_entry=0.960 LIHs=2.00
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=1.96
+  Overall containment: 0.720
+episode= 5100/6000 steps= 25500 epsilon=0.050 train_success_last100=0.740 replay=20000
+episode= 5200/6000 steps= 26000 epsilon=0.050 train_success_last100=0.740 replay=20000
+episode= 5300/6000 steps= 26500 epsilon=0.050 train_success_last100=0.690 replay=20000
+episode= 5400/6000 steps= 27000 epsilon=0.050 train_success_last100=0.760 replay=20000
+episode= 5500/6000 steps= 27500 epsilon=0.050 train_success_last100=0.730 replay=20000
+
+PDQN evaluation at episode 5500
+  random                                  containment=0.520 HIH_entry=0.560 LIHs=1.84
+  rational                                containment=0.120 HIH_entry=0.120 LIHs=1.68
+  weighting                               containment=0.520 HIH_entry=0.640 LIHs=1.96
+  loss_aversion                           containment=0.480 HIH_entry=0.520 LIHs=1.88
+  weighting_loss_aversion                 containment=0.520 HIH_entry=0.560 LIHs=1.80
+  investment                              containment=1.000 HIH_entry=1.000 LIHs=2.00
+  weighting_investment                    containment=0.960 HIH_entry=0.960 LIHs=2.00
+  loss_aversion_investment                containment=1.000 HIH_entry=1.000 LIHs=1.88
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=1.96
+  Overall containment: 0.680
+episode= 5600/6000 steps= 28000 epsilon=0.050 train_success_last100=0.680 replay=20000
+episode= 5700/6000 steps= 28500 epsilon=0.050 train_success_last100=0.690 replay=20000
+episode= 5800/6000 steps= 29000 epsilon=0.050 train_success_last100=0.630 replay=20000
+episode= 5900/6000 steps= 29500 epsilon=0.050 train_success_last100=0.790 replay=20000
+episode= 6000/6000 steps= 30000 epsilon=0.050 train_success_last100=0.710 replay=20000
+
+PDQN evaluation at episode 6000
+  random                                  containment=0.680 HIH_entry=0.720 LIHs=1.96
+  rational                                containment=0.200 HIH_entry=0.240 LIHs=1.72
+  weighting                               containment=0.400 HIH_entry=0.560 LIHs=1.96
+  loss_aversion                           containment=0.560 HIH_entry=0.680 LIHs=1.92
+  weighting_loss_aversion                 containment=0.520 HIH_entry=0.640 LIHs=1.88
+  investment                              containment=1.000 HIH_entry=1.000 LIHs=1.92
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=1.92
+  loss_aversion_investment                containment=1.000 HIH_entry=1.000 LIHs=1.92
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=1.84
+  Overall containment: 0.707
+
+Training complete. Best: psro_results_full/round_01/pdqn/best_pdqn.pt; Final: psro_results_full/round_01/pdqn/final_pdqn.pt
+
+Defender policies: 3
+Uniform meta weights: dqn_r01=0.333, ddqn_r01=0.333, pdqn_r01=0.333
+
+Attacker                              Expected mixture  Sampled mixture  Random defender
+random                                     0.480           0.485            0.200
+rational                                   0.462           0.415            0.135
+weighting                                  0.605           0.615            0.130
+loss_aversion                              0.518           0.490            0.170
+weighting_loss_aversion                    0.618           0.660            0.210
+investment                                 0.962           0.960            0.270
+weighting_investment                       0.997           0.990            0.380
+loss_aversion_investment                   0.967           0.975            0.370
+weighting_loss_aversion_investment         0.997           1.000            0.250
+Overall expected uniform containment: 0.734
+Overall sampled uniform containment:  0.732
+Overall random defender containment:  0.235
+Worst-attacker expected containment:  0.462
+Results saved to: psro_results_full/round_01/meta
+
+=== Round 2 | DQN oracle | seed=2060 ===
+Training DQN | device=mps | observation_dim=459 | actions=17 | horizon=5 | budget=2 | attacker_types=9
+episode=    1/6000 steps=     5 epsilon=1.000 train_success_last100=0.000 replay=5
+episode=  100/6000 steps=   500 epsilon=0.968 train_success_last100=0.210 replay=500
+episode=  200/6000 steps=  1000 epsilon=0.937 train_success_last100=0.180 replay=1000
+episode=  300/6000 steps=  1500 epsilon=0.905 train_success_last100=0.280 replay=1500
+episode=  400/6000 steps=  2000 epsilon=0.873 train_success_last100=0.250 replay=2000
+episode=  500/6000 steps=  2500 epsilon=0.842 train_success_last100=0.300 replay=2500
+
+DQN evaluation at episode 500
+  random                                  containment=0.160 HIH_entry=0.240 LIHs=1.84
+  rational                                containment=0.120 HIH_entry=0.200 LIHs=2.00
+  weighting                               containment=0.080 HIH_entry=0.160 LIHs=1.80
+  loss_aversion                           containment=0.040 HIH_entry=0.040 LIHs=1.60
+  weighting_loss_aversion                 containment=0.360 HIH_entry=0.400 LIHs=2.00
+  investment                              containment=0.720 HIH_entry=0.720 LIHs=2.00
+  weighting_investment                    containment=0.920 HIH_entry=0.920 LIHs=2.00
+  loss_aversion_investment                containment=0.720 HIH_entry=0.720 LIHs=2.00
+  weighting_loss_aversion_investment      containment=0.800 HIH_entry=0.800 LIHs=2.00
+  Overall containment: 0.436
+  Saved best checkpoint: psro_results_full/round_02/dqn/best_dqn.pt
+episode=  600/6000 steps=  3000 epsilon=0.810 train_success_last100=0.310 replay=3000
+episode=  700/6000 steps=  3500 epsilon=0.778 train_success_last100=0.380 replay=3500
+episode=  800/6000 steps=  4000 epsilon=0.747 train_success_last100=0.310 replay=4000
+episode=  900/6000 steps=  4500 epsilon=0.715 train_success_last100=0.350 replay=4500
+episode= 1000/6000 steps=  5000 epsilon=0.683 train_success_last100=0.380 replay=5000
+
+DQN evaluation at episode 1000
+  random                                  containment=0.160 HIH_entry=0.160 LIHs=1.88
+  rational                                containment=0.040 HIH_entry=0.080 LIHs=1.76
+  weighting                               containment=0.120 HIH_entry=0.160 LIHs=1.08
+  loss_aversion                           containment=0.040 HIH_entry=0.040 LIHs=1.16
+  weighting_loss_aversion                 containment=0.160 HIH_entry=0.280 LIHs=1.28
+  investment                              containment=0.760 HIH_entry=0.760 LIHs=1.84
+  weighting_investment                    containment=0.920 HIH_entry=0.920 LIHs=2.00
+  loss_aversion_investment                containment=0.840 HIH_entry=0.840 LIHs=1.96
+  weighting_loss_aversion_investment      containment=0.920 HIH_entry=0.920 LIHs=1.96
+  Overall containment: 0.440
+  Saved best checkpoint: psro_results_full/round_02/dqn/best_dqn.pt
+episode= 1100/6000 steps=  5500 epsilon=0.652 train_success_last100=0.370 replay=5500
+episode= 1200/6000 steps=  6000 epsilon=0.620 train_success_last100=0.410 replay=6000
+episode= 1300/6000 steps=  6500 epsilon=0.588 train_success_last100=0.380 replay=6500
+episode= 1400/6000 steps=  7000 epsilon=0.557 train_success_last100=0.470 replay=7000
+episode= 1500/6000 steps=  7500 epsilon=0.525 train_success_last100=0.440 replay=7500
+
+DQN evaluation at episode 1500
+  random                                  containment=0.240 HIH_entry=0.520 LIHs=2.00
+  rational                                containment=0.160 HIH_entry=0.440 LIHs=1.96
+  weighting                               containment=0.360 HIH_entry=0.400 LIHs=1.32
+  loss_aversion                           containment=0.360 HIH_entry=0.480 LIHs=1.92
+  weighting_loss_aversion                 containment=0.520 HIH_entry=0.840 LIHs=2.00
+  investment                              containment=0.920 HIH_entry=0.920 LIHs=1.96
+  weighting_investment                    containment=0.920 HIH_entry=0.920 LIHs=1.96
+  loss_aversion_investment                containment=0.960 HIH_entry=0.960 LIHs=1.92
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=1.88
+  Overall containment: 0.604
+  Saved best checkpoint: psro_results_full/round_02/dqn/best_dqn.pt
+episode= 1600/6000 steps=  8000 epsilon=0.493 train_success_last100=0.500 replay=8000
+episode= 1700/6000 steps=  8500 epsilon=0.462 train_success_last100=0.410 replay=8500
+episode= 1800/6000 steps=  9000 epsilon=0.430 train_success_last100=0.480 replay=9000
+episode= 1900/6000 steps=  9500 epsilon=0.398 train_success_last100=0.550 replay=9500
+episode= 2000/6000 steps= 10000 epsilon=0.367 train_success_last100=0.400 replay=10000
+
+DQN evaluation at episode 2000
+  random                                  containment=0.120 HIH_entry=0.200 LIHs=1.96
+  rational                                containment=0.240 HIH_entry=0.320 LIHs=1.88
+  weighting                               containment=0.200 HIH_entry=0.200 LIHs=1.44
+  loss_aversion                           containment=0.320 HIH_entry=0.440 LIHs=1.64
+  weighting_loss_aversion                 containment=0.400 HIH_entry=0.600 LIHs=1.60
+  investment                              containment=0.960 HIH_entry=0.960 LIHs=1.96
+  weighting_investment                    containment=0.960 HIH_entry=0.960 LIHs=1.92
+  loss_aversion_investment                containment=0.960 HIH_entry=0.960 LIHs=2.00
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=1.96
+  Overall containment: 0.573
+episode= 2100/6000 steps= 10500 epsilon=0.335 train_success_last100=0.520 replay=10500
+episode= 2200/6000 steps= 11000 epsilon=0.303 train_success_last100=0.550 replay=11000
+episode= 2300/6000 steps= 11500 epsilon=0.272 train_success_last100=0.520 replay=11500
+episode= 2400/6000 steps= 12000 epsilon=0.240 train_success_last100=0.610 replay=12000
+episode= 2500/6000 steps= 12500 epsilon=0.208 train_success_last100=0.600 replay=12500
+
+DQN evaluation at episode 2500
+  random                                  containment=0.200 HIH_entry=0.320 LIHs=1.76
+  rational                                containment=0.280 HIH_entry=0.480 LIHs=2.00
+  weighting                               containment=0.320 HIH_entry=0.320 LIHs=1.92
+  loss_aversion                           containment=0.280 HIH_entry=0.480 LIHs=1.92
+  weighting_loss_aversion                 containment=0.520 HIH_entry=0.720 LIHs=1.96
+  investment                              containment=0.920 HIH_entry=0.920 LIHs=1.96
+  weighting_investment                    containment=0.960 HIH_entry=0.960 LIHs=1.96
+  loss_aversion_investment                containment=0.960 HIH_entry=0.960 LIHs=2.00
+  weighting_loss_aversion_investment      containment=0.960 HIH_entry=0.960 LIHs=1.92
+  Overall containment: 0.600
+episode= 2600/6000 steps= 13000 epsilon=0.177 train_success_last100=0.660 replay=13000
+episode= 2700/6000 steps= 13500 epsilon=0.145 train_success_last100=0.610 replay=13500
+episode= 2800/6000 steps= 14000 epsilon=0.113 train_success_last100=0.640 replay=14000
+episode= 2900/6000 steps= 14500 epsilon=0.082 train_success_last100=0.610 replay=14500
+episode= 3000/6000 steps= 15000 epsilon=0.050 train_success_last100=0.630 replay=15000
+
+DQN evaluation at episode 3000
+  random                                  containment=0.320 HIH_entry=0.400 LIHs=1.92
+  rational                                containment=0.240 HIH_entry=0.440 LIHs=2.00
+  weighting                               containment=0.240 HIH_entry=0.240 LIHs=1.96
+  loss_aversion                           containment=0.280 HIH_entry=0.360 LIHs=1.84
+  weighting_loss_aversion                 containment=0.480 HIH_entry=0.600 LIHs=2.00
+  investment                              containment=1.000 HIH_entry=1.000 LIHs=1.88
+  weighting_investment                    containment=0.960 HIH_entry=0.960 LIHs=2.00
+  loss_aversion_investment                containment=1.000 HIH_entry=1.000 LIHs=1.96
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=1.96
+  Overall containment: 0.613
+  Saved best checkpoint: psro_results_full/round_02/dqn/best_dqn.pt
+episode= 3100/6000 steps= 15500 epsilon=0.050 train_success_last100=0.680 replay=15500
+episode= 3200/6000 steps= 16000 epsilon=0.050 train_success_last100=0.630 replay=16000
+episode= 3300/6000 steps= 16500 epsilon=0.050 train_success_last100=0.640 replay=16500
+episode= 3400/6000 steps= 17000 epsilon=0.050 train_success_last100=0.620 replay=17000
+episode= 3500/6000 steps= 17500 epsilon=0.050 train_success_last100=0.690 replay=17500
+
+DQN evaluation at episode 3500
+  random                                  containment=0.400 HIH_entry=0.440 LIHs=1.92
+  rational                                containment=0.200 HIH_entry=0.400 LIHs=1.96
+  weighting                               containment=0.320 HIH_entry=0.400 LIHs=1.96
+  loss_aversion                           containment=0.360 HIH_entry=0.440 LIHs=1.92
+  weighting_loss_aversion                 containment=0.680 HIH_entry=0.800 LIHs=1.96
+  investment                              containment=1.000 HIH_entry=1.000 LIHs=1.88
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=1.96
+  loss_aversion_investment                containment=1.000 HIH_entry=1.000 LIHs=1.92
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=1.96
+  Overall containment: 0.662
+  Saved best checkpoint: psro_results_full/round_02/dqn/best_dqn.pt
+episode= 3600/6000 steps= 18000 epsilon=0.050 train_success_last100=0.730 replay=18000
+episode= 3700/6000 steps= 18500 epsilon=0.050 train_success_last100=0.700 replay=18500
+episode= 3800/6000 steps= 19000 epsilon=0.050 train_success_last100=0.660 replay=19000
+episode= 3900/6000 steps= 19500 epsilon=0.050 train_success_last100=0.730 replay=19500
+episode= 4000/6000 steps= 20000 epsilon=0.050 train_success_last100=0.740 replay=20000
+
+DQN evaluation at episode 4000
+  random                                  containment=0.440 HIH_entry=0.520 LIHs=2.00
+  rational                                containment=0.400 HIH_entry=0.600 LIHs=2.00
+  weighting                               containment=0.440 HIH_entry=0.520 LIHs=1.96
+  loss_aversion                           containment=0.320 HIH_entry=0.600 LIHs=1.92
+  weighting_loss_aversion                 containment=0.600 HIH_entry=0.640 LIHs=1.96
+  investment                              containment=1.000 HIH_entry=1.000 LIHs=1.84
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=2.00
+  loss_aversion_investment                containment=1.000 HIH_entry=1.000 LIHs=1.88
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=1.92
+  Overall containment: 0.689
+  Saved best checkpoint: psro_results_full/round_02/dqn/best_dqn.pt
+episode= 4100/6000 steps= 20500 epsilon=0.050 train_success_last100=0.730 replay=20000
+episode= 4200/6000 steps= 21000 epsilon=0.050 train_success_last100=0.680 replay=20000
+episode= 4300/6000 steps= 21500 epsilon=0.050 train_success_last100=0.740 replay=20000
+episode= 4400/6000 steps= 22000 epsilon=0.050 train_success_last100=0.780 replay=20000
+episode= 4500/6000 steps= 22500 epsilon=0.050 train_success_last100=0.690 replay=20000
+
+DQN evaluation at episode 4500
+  random                                  containment=0.320 HIH_entry=0.480 LIHs=1.80
+  rational                                containment=0.280 HIH_entry=0.480 LIHs=1.80
+  weighting                               containment=0.480 HIH_entry=0.520 LIHs=1.72
+  loss_aversion                           containment=0.400 HIH_entry=0.600 LIHs=1.84
+  weighting_loss_aversion                 containment=0.400 HIH_entry=0.520 LIHs=1.88
+  investment                              containment=0.960 HIH_entry=0.960 LIHs=1.92
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=2.00
+  loss_aversion_investment                containment=1.000 HIH_entry=1.000 LIHs=1.92
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=1.96
+  Overall containment: 0.649
+episode= 4600/6000 steps= 23000 epsilon=0.050 train_success_last100=0.700 replay=20000
+episode= 4700/6000 steps= 23500 epsilon=0.050 train_success_last100=0.740 replay=20000
+episode= 4800/6000 steps= 24000 epsilon=0.050 train_success_last100=0.720 replay=20000
+episode= 4900/6000 steps= 24500 epsilon=0.050 train_success_last100=0.650 replay=20000
+episode= 5000/6000 steps= 25000 epsilon=0.050 train_success_last100=0.640 replay=20000
+
+DQN evaluation at episode 5000
+  random                                  containment=0.560 HIH_entry=0.640 LIHs=1.88
+  rational                                containment=0.280 HIH_entry=0.520 LIHs=2.00
+  weighting                               containment=0.560 HIH_entry=0.600 LIHs=1.92
+  loss_aversion                           containment=0.520 HIH_entry=0.720 LIHs=2.00
+  weighting_loss_aversion                 containment=0.600 HIH_entry=0.840 LIHs=1.96
+  investment                              containment=0.960 HIH_entry=0.960 LIHs=2.00
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=2.00
+  loss_aversion_investment                containment=0.960 HIH_entry=0.960 LIHs=2.00
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=2.00
+  Overall containment: 0.716
+  Saved best checkpoint: psro_results_full/round_02/dqn/best_dqn.pt
+episode= 5100/6000 steps= 25500 epsilon=0.050 train_success_last100=0.700 replay=20000
+episode= 5200/6000 steps= 26000 epsilon=0.050 train_success_last100=0.700 replay=20000
+episode= 5300/6000 steps= 26500 epsilon=0.050 train_success_last100=0.680 replay=20000
+episode= 5400/6000 steps= 27000 epsilon=0.050 train_success_last100=0.730 replay=20000
+episode= 5500/6000 steps= 27500 epsilon=0.050 train_success_last100=0.720 replay=20000
+
+DQN evaluation at episode 5500
+  random                                  containment=0.480 HIH_entry=0.520 LIHs=2.00
+  rational                                containment=0.360 HIH_entry=0.520 LIHs=1.96
+  weighting                               containment=0.480 HIH_entry=0.520 LIHs=1.84
+  loss_aversion                           containment=0.440 HIH_entry=0.640 LIHs=1.84
+  weighting_loss_aversion                 containment=0.640 HIH_entry=0.720 LIHs=1.84
+  investment                              containment=1.000 HIH_entry=1.000 LIHs=1.88
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=2.00
+  loss_aversion_investment                containment=1.000 HIH_entry=1.000 LIHs=2.00
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=2.00
+  Overall containment: 0.711
+episode= 5600/6000 steps= 28000 epsilon=0.050 train_success_last100=0.690 replay=20000
+episode= 5700/6000 steps= 28500 epsilon=0.050 train_success_last100=0.750 replay=20000
+episode= 5800/6000 steps= 29000 epsilon=0.050 train_success_last100=0.760 replay=20000
+episode= 5900/6000 steps= 29500 epsilon=0.050 train_success_last100=0.650 replay=20000
+episode= 6000/6000 steps= 30000 epsilon=0.050 train_success_last100=0.670 replay=20000
+
+DQN evaluation at episode 6000
+  random                                  containment=0.360 HIH_entry=0.400 LIHs=2.00
+  rational                                containment=0.520 HIH_entry=0.560 LIHs=1.92
+  weighting                               containment=0.440 HIH_entry=0.520 LIHs=2.00
+  loss_aversion                           containment=0.440 HIH_entry=0.640 LIHs=2.00
+  weighting_loss_aversion                 containment=0.520 HIH_entry=0.600 LIHs=1.96
+  investment                              containment=1.000 HIH_entry=1.000 LIHs=1.88
+  weighting_investment                    containment=0.920 HIH_entry=0.920 LIHs=1.96
+  loss_aversion_investment                containment=0.960 HIH_entry=0.960 LIHs=1.96
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=2.00
+  Overall containment: 0.684
+
+Training complete. Best: psro_results_full/round_02/dqn/best_dqn.pt; Final: psro_results_full/round_02/dqn/final_dqn.pt
+
+=== Round 2 | DDQN oracle | seed=102060 ===
+Training DDQN | device=mps | observation_dim=459 | actions=17 | horizon=5 | budget=2 | attacker_types=9
+episode=    1/6000 steps=     5 epsilon=1.000 train_success_last100=0.000 replay=5
+episode=  100/6000 steps=   500 epsilon=0.968 train_success_last100=0.170 replay=500
+episode=  200/6000 steps=  1000 epsilon=0.937 train_success_last100=0.220 replay=1000
+episode=  300/6000 steps=  1500 epsilon=0.905 train_success_last100=0.270 replay=1500
+episode=  400/6000 steps=  2000 epsilon=0.873 train_success_last100=0.280 replay=2000
+episode=  500/6000 steps=  2500 epsilon=0.842 train_success_last100=0.240 replay=2500
+
+DDQN evaluation at episode 500
+  random                                  containment=0.200 HIH_entry=0.240 LIHs=2.00
+  rational                                containment=0.160 HIH_entry=0.360 LIHs=1.84
+  weighting                               containment=0.200 HIH_entry=0.360 LIHs=1.96
+  loss_aversion                           containment=0.240 HIH_entry=0.440 LIHs=1.96
+  weighting_loss_aversion                 containment=0.120 HIH_entry=0.600 LIHs=1.96
+  investment                              containment=0.680 HIH_entry=0.680 LIHs=1.80
+  weighting_investment                    containment=0.760 HIH_entry=0.760 LIHs=1.52
+  loss_aversion_investment                containment=0.760 HIH_entry=0.760 LIHs=1.88
+  weighting_loss_aversion_investment      containment=0.760 HIH_entry=0.760 LIHs=1.92
+  Overall containment: 0.431
+  Saved best checkpoint: psro_results_full/round_02/ddqn/best_ddqn.pt
+episode=  600/6000 steps=  3000 epsilon=0.810 train_success_last100=0.330 replay=3000
+episode=  700/6000 steps=  3500 epsilon=0.778 train_success_last100=0.290 replay=3500
+episode=  800/6000 steps=  4000 epsilon=0.747 train_success_last100=0.320 replay=4000
+episode=  900/6000 steps=  4500 epsilon=0.715 train_success_last100=0.290 replay=4500
+episode= 1000/6000 steps=  5000 epsilon=0.683 train_success_last100=0.290 replay=5000
+
+DDQN evaluation at episode 1000
+  random                                  containment=0.240 HIH_entry=0.360 LIHs=1.92
+  rational                                containment=0.160 HIH_entry=0.440 LIHs=2.00
+  weighting                               containment=0.160 HIH_entry=0.320 LIHs=1.96
+  loss_aversion                           containment=0.200 HIH_entry=0.320 LIHs=2.00
+  weighting_loss_aversion                 containment=0.280 HIH_entry=0.480 LIHs=2.00
+  investment                              containment=0.880 HIH_entry=0.880 LIHs=2.00
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=2.00
+  loss_aversion_investment                containment=1.000 HIH_entry=1.000 LIHs=2.00
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=2.00
+  Overall containment: 0.547
+  Saved best checkpoint: psro_results_full/round_02/ddqn/best_ddqn.pt
+episode= 1100/6000 steps=  5500 epsilon=0.652 train_success_last100=0.310 replay=5500
+episode= 1200/6000 steps=  6000 epsilon=0.620 train_success_last100=0.370 replay=6000
+episode= 1300/6000 steps=  6500 epsilon=0.588 train_success_last100=0.360 replay=6500
+episode= 1400/6000 steps=  7000 epsilon=0.557 train_success_last100=0.350 replay=7000
+episode= 1500/6000 steps=  7500 epsilon=0.525 train_success_last100=0.460 replay=7500
+
+DDQN evaluation at episode 1500
+  random                                  containment=0.160 HIH_entry=0.280 LIHs=2.00
+  rational                                containment=0.120 HIH_entry=0.200 LIHs=1.88
+  weighting                               containment=0.280 HIH_entry=0.360 LIHs=1.76
+  loss_aversion                           containment=0.160 HIH_entry=0.280 LIHs=1.96
+  weighting_loss_aversion                 containment=0.360 HIH_entry=0.360 LIHs=2.00
+  investment                              containment=0.880 HIH_entry=0.880 LIHs=2.00
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=1.96
+  loss_aversion_investment                containment=0.960 HIH_entry=0.960 LIHs=2.00
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=2.00
+  Overall containment: 0.547
+episode= 1600/6000 steps=  8000 epsilon=0.493 train_success_last100=0.480 replay=8000
+episode= 1700/6000 steps=  8500 epsilon=0.462 train_success_last100=0.550 replay=8500
+episode= 1800/6000 steps=  9000 epsilon=0.430 train_success_last100=0.460 replay=9000
+episode= 1900/6000 steps=  9500 epsilon=0.398 train_success_last100=0.450 replay=9500
+episode= 2000/6000 steps= 10000 epsilon=0.367 train_success_last100=0.520 replay=10000
+
+DDQN evaluation at episode 2000
+  random                                  containment=0.440 HIH_entry=0.480 LIHs=2.00
+  rational                                containment=0.200 HIH_entry=0.360 LIHs=1.84
+  weighting                               containment=0.400 HIH_entry=0.520 LIHs=1.96
+  loss_aversion                           containment=0.320 HIH_entry=0.400 LIHs=1.88
+  weighting_loss_aversion                 containment=0.360 HIH_entry=0.480 LIHs=2.00
+  investment                              containment=0.880 HIH_entry=0.880 LIHs=1.96
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=2.00
+  loss_aversion_investment                containment=0.840 HIH_entry=0.840 LIHs=1.76
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=2.00
+  Overall containment: 0.604
+  Saved best checkpoint: psro_results_full/round_02/ddqn/best_ddqn.pt
+episode= 2100/6000 steps= 10500 epsilon=0.335 train_success_last100=0.530 replay=10500
+episode= 2200/6000 steps= 11000 epsilon=0.303 train_success_last100=0.530 replay=11000
+episode= 2300/6000 steps= 11500 epsilon=0.272 train_success_last100=0.490 replay=11500
+episode= 2400/6000 steps= 12000 epsilon=0.240 train_success_last100=0.550 replay=12000
+episode= 2500/6000 steps= 12500 epsilon=0.208 train_success_last100=0.530 replay=12500
+
+DDQN evaluation at episode 2500
+  random                                  containment=0.480 HIH_entry=0.600 LIHs=2.00
+  rational                                containment=0.280 HIH_entry=0.440 LIHs=1.96
+  weighting                               containment=0.280 HIH_entry=0.560 LIHs=1.96
+  loss_aversion                           containment=0.160 HIH_entry=0.400 LIHs=2.00
+  weighting_loss_aversion                 containment=0.360 HIH_entry=0.360 LIHs=2.00
+  investment                              containment=0.840 HIH_entry=0.840 LIHs=1.96
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=2.00
+  loss_aversion_investment                containment=1.000 HIH_entry=1.000 LIHs=2.00
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=2.00
+  Overall containment: 0.600
+episode= 2600/6000 steps= 13000 epsilon=0.177 train_success_last100=0.680 replay=13000
+episode= 2700/6000 steps= 13500 epsilon=0.145 train_success_last100=0.590 replay=13500
+episode= 2800/6000 steps= 14000 epsilon=0.113 train_success_last100=0.600 replay=14000
+episode= 2900/6000 steps= 14500 epsilon=0.082 train_success_last100=0.590 replay=14500
+episode= 3000/6000 steps= 15000 epsilon=0.050 train_success_last100=0.680 replay=15000
+
+DDQN evaluation at episode 3000
+  random                                  containment=0.600 HIH_entry=0.600 LIHs=2.00
+  rational                                containment=0.320 HIH_entry=0.480 LIHs=1.96
+  weighting                               containment=0.440 HIH_entry=0.560 LIHs=2.00
+  loss_aversion                           containment=0.440 HIH_entry=0.480 LIHs=1.96
+  weighting_loss_aversion                 containment=0.600 HIH_entry=0.600 LIHs=2.00
+  investment                              containment=0.960 HIH_entry=0.960 LIHs=1.96
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=2.00
+  loss_aversion_investment                containment=1.000 HIH_entry=1.000 LIHs=1.92
+  weighting_loss_aversion_investment      containment=0.960 HIH_entry=0.960 LIHs=1.92
+  Overall containment: 0.702
+  Saved best checkpoint: psro_results_full/round_02/ddqn/best_ddqn.pt
+episode= 3100/6000 steps= 15500 epsilon=0.050 train_success_last100=0.700 replay=15500
+episode= 3200/6000 steps= 16000 epsilon=0.050 train_success_last100=0.650 replay=16000
+episode= 3300/6000 steps= 16500 epsilon=0.050 train_success_last100=0.660 replay=16500
+episode= 3400/6000 steps= 17000 epsilon=0.050 train_success_last100=0.680 replay=17000
+episode= 3500/6000 steps= 17500 epsilon=0.050 train_success_last100=0.640 replay=17500
+
+DDQN evaluation at episode 3500
+  random                                  containment=0.400 HIH_entry=0.440 LIHs=1.88
+  rational                                containment=0.280 HIH_entry=0.560 LIHs=1.96
+  weighting                               containment=0.440 HIH_entry=0.600 LIHs=1.96
+  loss_aversion                           containment=0.480 HIH_entry=0.640 LIHs=1.96
+  weighting_loss_aversion                 containment=0.600 HIH_entry=0.600 LIHs=2.00
+  investment                              containment=0.920 HIH_entry=0.920 LIHs=2.00
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=2.00
+  loss_aversion_investment                containment=1.000 HIH_entry=1.000 LIHs=2.00
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=2.00
+  Overall containment: 0.680
+episode= 3600/6000 steps= 18000 epsilon=0.050 train_success_last100=0.690 replay=18000
+episode= 3700/6000 steps= 18500 epsilon=0.050 train_success_last100=0.710 replay=18500
+episode= 3800/6000 steps= 19000 epsilon=0.050 train_success_last100=0.710 replay=19000
+episode= 3900/6000 steps= 19500 epsilon=0.050 train_success_last100=0.680 replay=19500
+episode= 4000/6000 steps= 20000 epsilon=0.050 train_success_last100=0.650 replay=20000
+
+DDQN evaluation at episode 4000
+  random                                  containment=0.680 HIH_entry=0.800 LIHs=2.00
+  rational                                containment=0.320 HIH_entry=0.440 LIHs=1.96
+  weighting                               containment=0.400 HIH_entry=0.440 LIHs=1.92
+  loss_aversion                           containment=0.520 HIH_entry=0.640 LIHs=2.00
+  weighting_loss_aversion                 containment=0.520 HIH_entry=0.640 LIHs=2.00
+  investment                              containment=0.960 HIH_entry=0.960 LIHs=2.00
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=2.00
+  loss_aversion_investment                containment=1.000 HIH_entry=1.000 LIHs=2.00
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=2.00
+  Overall containment: 0.711
+  Saved best checkpoint: psro_results_full/round_02/ddqn/best_ddqn.pt
+episode= 4100/6000 steps= 20500 epsilon=0.050 train_success_last100=0.670 replay=20000
+episode= 4200/6000 steps= 21000 epsilon=0.050 train_success_last100=0.680 replay=20000
+episode= 4300/6000 steps= 21500 epsilon=0.050 train_success_last100=0.710 replay=20000
+episode= 4400/6000 steps= 22000 epsilon=0.050 train_success_last100=0.700 replay=20000
+episode= 4500/6000 steps= 22500 epsilon=0.050 train_success_last100=0.640 replay=20000
+
+DDQN evaluation at episode 4500
+  random                                  containment=0.560 HIH_entry=0.760 LIHs=2.00
+  rational                                containment=0.360 HIH_entry=0.520 LIHs=2.00
+  weighting                               containment=0.440 HIH_entry=0.560 LIHs=2.00
+  loss_aversion                           containment=0.600 HIH_entry=0.640 LIHs=2.00
+  weighting_loss_aversion                 containment=0.520 HIH_entry=0.680 LIHs=2.00
+  investment                              containment=0.960 HIH_entry=0.960 LIHs=2.00
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=2.00
+  loss_aversion_investment                containment=1.000 HIH_entry=1.000 LIHs=2.00
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=2.00
+  Overall containment: 0.716
+  Saved best checkpoint: psro_results_full/round_02/ddqn/best_ddqn.pt
+episode= 4600/6000 steps= 23000 epsilon=0.050 train_success_last100=0.680 replay=20000
+episode= 4700/6000 steps= 23500 epsilon=0.050 train_success_last100=0.740 replay=20000
+episode= 4800/6000 steps= 24000 epsilon=0.050 train_success_last100=0.740 replay=20000
+episode= 4900/6000 steps= 24500 epsilon=0.050 train_success_last100=0.660 replay=20000
+episode= 5000/6000 steps= 25000 epsilon=0.050 train_success_last100=0.730 replay=20000
+
+DDQN evaluation at episode 5000
+  random                                  containment=0.520 HIH_entry=0.720 LIHs=2.00
+  rational                                containment=0.360 HIH_entry=0.480 LIHs=2.00
+  weighting                               containment=0.560 HIH_entry=0.560 LIHs=1.96
+  loss_aversion                           containment=0.480 HIH_entry=0.600 LIHs=2.00
+  weighting_loss_aversion                 containment=0.560 HIH_entry=0.640 LIHs=2.00
+  investment                              containment=0.880 HIH_entry=0.880 LIHs=2.00
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=2.00
+  loss_aversion_investment                containment=1.000 HIH_entry=1.000 LIHs=2.00
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=2.00
+  Overall containment: 0.707
+episode= 5100/6000 steps= 25500 epsilon=0.050 train_success_last100=0.720 replay=20000
+episode= 5200/6000 steps= 26000 epsilon=0.050 train_success_last100=0.760 replay=20000
+episode= 5300/6000 steps= 26500 epsilon=0.050 train_success_last100=0.750 replay=20000
+episode= 5400/6000 steps= 27000 epsilon=0.050 train_success_last100=0.800 replay=20000
+episode= 5500/6000 steps= 27500 epsilon=0.050 train_success_last100=0.700 replay=20000
+
+DDQN evaluation at episode 5500
+  random                                  containment=0.520 HIH_entry=0.640 LIHs=2.00
+  rational                                containment=0.360 HIH_entry=0.400 LIHs=2.00
+  weighting                               containment=0.440 HIH_entry=0.480 LIHs=1.96
+  loss_aversion                           containment=0.640 HIH_entry=0.720 LIHs=1.96
+  weighting_loss_aversion                 containment=0.680 HIH_entry=0.760 LIHs=2.00
+  investment                              containment=0.920 HIH_entry=0.920 LIHs=2.00
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=1.96
+  loss_aversion_investment                containment=1.000 HIH_entry=1.000 LIHs=2.00
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=2.00
+  Overall containment: 0.729
+  Saved best checkpoint: psro_results_full/round_02/ddqn/best_ddqn.pt
+episode= 5600/6000 steps= 28000 epsilon=0.050 train_success_last100=0.770 replay=20000
+episode= 5700/6000 steps= 28500 epsilon=0.050 train_success_last100=0.740 replay=20000
+episode= 5800/6000 steps= 29000 epsilon=0.050 train_success_last100=0.720 replay=20000
+episode= 5900/6000 steps= 29500 epsilon=0.050 train_success_last100=0.700 replay=20000
+episode= 6000/6000 steps= 30000 epsilon=0.050 train_success_last100=0.740 replay=20000
+
+DDQN evaluation at episode 6000
+  random                                  containment=0.440 HIH_entry=0.480 LIHs=1.88
+  rational                                containment=0.480 HIH_entry=0.600 LIHs=1.96
+  weighting                               containment=0.600 HIH_entry=0.800 LIHs=1.96
+  loss_aversion                           containment=0.520 HIH_entry=0.680 LIHs=1.96
+  weighting_loss_aversion                 containment=0.680 HIH_entry=0.760 LIHs=2.00
+  investment                              containment=1.000 HIH_entry=1.000 LIHs=2.00
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=2.00
+  loss_aversion_investment                containment=1.000 HIH_entry=1.000 LIHs=2.00
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=2.00
+  Overall containment: 0.747
+  Saved best checkpoint: psro_results_full/round_02/ddqn/best_ddqn.pt
+
+Training complete. Best: psro_results_full/round_02/ddqn/best_ddqn.pt; Final: psro_results_full/round_02/ddqn/final_ddqn.pt
+
+=== Round 2 | PDQN oracle | seed=202060 ===
+Training PDQN | device=mps | observation_dim=459 | actions=17 | horizon=5 | budget=2 | attacker_types=9
+episode=    1/6000 steps=     5 epsilon=1.000 train_success_last100=0.000 replay=5
+episode=  100/6000 steps=   500 epsilon=0.968 train_success_last100=0.190 replay=500
+episode=  200/6000 steps=  1000 epsilon=0.937 train_success_last100=0.210 replay=1000
+episode=  300/6000 steps=  1500 epsilon=0.905 train_success_last100=0.250 replay=1500
+episode=  400/6000 steps=  2000 epsilon=0.873 train_success_last100=0.310 replay=2000
+episode=  500/6000 steps=  2500 epsilon=0.842 train_success_last100=0.310 replay=2500
+
+PDQN evaluation at episode 500
+  random                                  containment=0.040 HIH_entry=0.040 LIHs=1.44
+  rational                                containment=0.160 HIH_entry=0.280 LIHs=2.00
+  weighting                               containment=0.320 HIH_entry=0.360 LIHs=1.48
+  loss_aversion                           containment=0.280 HIH_entry=0.480 LIHs=1.80
+  weighting_loss_aversion                 containment=0.320 HIH_entry=0.600 LIHs=1.72
+  investment                              containment=0.600 HIH_entry=0.600 LIHs=1.88
+  weighting_investment                    containment=0.720 HIH_entry=0.720 LIHs=1.52
+  loss_aversion_investment                containment=0.640 HIH_entry=0.640 LIHs=1.96
+  weighting_loss_aversion_investment      containment=0.800 HIH_entry=0.800 LIHs=2.00
+  Overall containment: 0.431
+  Saved best checkpoint: psro_results_full/round_02/pdqn/best_pdqn.pt
+episode=  600/6000 steps=  3000 epsilon=0.810 train_success_last100=0.270 replay=3000
+episode=  700/6000 steps=  3500 epsilon=0.778 train_success_last100=0.250 replay=3500
+episode=  800/6000 steps=  4000 epsilon=0.747 train_success_last100=0.340 replay=4000
+episode=  900/6000 steps=  4500 epsilon=0.715 train_success_last100=0.350 replay=4500
+episode= 1000/6000 steps=  5000 epsilon=0.683 train_success_last100=0.320 replay=5000
+
+PDQN evaluation at episode 1000
+  random                                  containment=0.400 HIH_entry=0.560 LIHs=1.92
+  rational                                containment=0.120 HIH_entry=0.240 LIHs=1.76
+  weighting                               containment=0.080 HIH_entry=0.080 LIHs=0.80
+  loss_aversion                           containment=0.200 HIH_entry=0.320 LIHs=1.68
+  weighting_loss_aversion                 containment=0.080 HIH_entry=0.080 LIHs=1.20
+  investment                              containment=0.840 HIH_entry=0.840 LIHs=1.96
+  weighting_investment                    containment=0.880 HIH_entry=0.880 LIHs=2.00
+  loss_aversion_investment                containment=0.880 HIH_entry=0.880 LIHs=1.92
+  weighting_loss_aversion_investment      containment=0.840 HIH_entry=0.840 LIHs=2.00
+  Overall containment: 0.480
+  Saved best checkpoint: psro_results_full/round_02/pdqn/best_pdqn.pt
+episode= 1100/6000 steps=  5500 epsilon=0.652 train_success_last100=0.330 replay=5500
+episode= 1200/6000 steps=  6000 epsilon=0.620 train_success_last100=0.370 replay=6000
+episode= 1300/6000 steps=  6500 epsilon=0.588 train_success_last100=0.330 replay=6500
+episode= 1400/6000 steps=  7000 epsilon=0.557 train_success_last100=0.380 replay=7000
+episode= 1500/6000 steps=  7500 epsilon=0.525 train_success_last100=0.440 replay=7500
+
+PDQN evaluation at episode 1500
+  random                                  containment=0.320 HIH_entry=0.360 LIHs=1.96
+  rational                                containment=0.120 HIH_entry=0.120 LIHs=1.52
+  weighting                               containment=0.240 HIH_entry=0.280 LIHs=1.40
+  loss_aversion                           containment=0.240 HIH_entry=0.280 LIHs=1.92
+  weighting_loss_aversion                 containment=0.160 HIH_entry=0.160 LIHs=1.56
+  investment                              containment=0.920 HIH_entry=0.920 LIHs=2.00
+  weighting_investment                    containment=0.920 HIH_entry=0.920 LIHs=2.00
+  loss_aversion_investment                containment=1.000 HIH_entry=1.000 LIHs=2.00
+  weighting_loss_aversion_investment      containment=0.960 HIH_entry=0.960 LIHs=1.88
+  Overall containment: 0.542
+  Saved best checkpoint: psro_results_full/round_02/pdqn/best_pdqn.pt
+episode= 1600/6000 steps=  8000 epsilon=0.493 train_success_last100=0.500 replay=8000
+episode= 1700/6000 steps=  8500 epsilon=0.462 train_success_last100=0.480 replay=8500
+episode= 1800/6000 steps=  9000 epsilon=0.430 train_success_last100=0.460 replay=9000
+episode= 1900/6000 steps=  9500 epsilon=0.398 train_success_last100=0.470 replay=9500
+episode= 2000/6000 steps= 10000 epsilon=0.367 train_success_last100=0.530 replay=10000
+
+PDQN evaluation at episode 2000
+  random                                  containment=0.280 HIH_entry=0.360 LIHs=1.92
+  rational                                containment=0.080 HIH_entry=0.240 LIHs=1.92
+  weighting                               containment=0.280 HIH_entry=0.480 LIHs=1.92
+  loss_aversion                           containment=0.520 HIH_entry=0.640 LIHs=1.84
+  weighting_loss_aversion                 containment=0.560 HIH_entry=0.640 LIHs=1.92
+  investment                              containment=0.960 HIH_entry=0.960 LIHs=1.96
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=1.96
+  loss_aversion_investment                containment=1.000 HIH_entry=1.000 LIHs=1.92
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=1.96
+  Overall containment: 0.631
+  Saved best checkpoint: psro_results_full/round_02/pdqn/best_pdqn.pt
+episode= 2100/6000 steps= 10500 epsilon=0.335 train_success_last100=0.570 replay=10500
+episode= 2200/6000 steps= 11000 epsilon=0.303 train_success_last100=0.470 replay=11000
+episode= 2300/6000 steps= 11500 epsilon=0.272 train_success_last100=0.600 replay=11500
+episode= 2400/6000 steps= 12000 epsilon=0.240 train_success_last100=0.570 replay=12000
+episode= 2500/6000 steps= 12500 epsilon=0.208 train_success_last100=0.560 replay=12500
+
+PDQN evaluation at episode 2500
+  random                                  containment=0.400 HIH_entry=0.440 LIHs=1.88
+  rational                                containment=0.120 HIH_entry=0.240 LIHs=1.80
+  weighting                               containment=0.280 HIH_entry=0.360 LIHs=1.96
+  loss_aversion                           containment=0.320 HIH_entry=0.440 LIHs=1.88
+  weighting_loss_aversion                 containment=0.280 HIH_entry=0.480 LIHs=1.92
+  investment                              containment=0.960 HIH_entry=0.960 LIHs=1.92
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=1.92
+  loss_aversion_investment                containment=0.800 HIH_entry=0.800 LIHs=1.96
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=1.96
+  Overall containment: 0.573
+episode= 2600/6000 steps= 13000 epsilon=0.177 train_success_last100=0.530 replay=13000
+episode= 2700/6000 steps= 13500 epsilon=0.145 train_success_last100=0.560 replay=13500
+episode= 2800/6000 steps= 14000 epsilon=0.113 train_success_last100=0.630 replay=14000
+episode= 2900/6000 steps= 14500 epsilon=0.082 train_success_last100=0.550 replay=14500
+episode= 3000/6000 steps= 15000 epsilon=0.050 train_success_last100=0.670 replay=15000
+
+PDQN evaluation at episode 3000
+  random                                  containment=0.240 HIH_entry=0.440 LIHs=1.96
+  rational                                containment=0.160 HIH_entry=0.240 LIHs=1.92
+  weighting                               containment=0.240 HIH_entry=0.440 LIHs=1.92
+  loss_aversion                           containment=0.200 HIH_entry=0.400 LIHs=1.92
+  weighting_loss_aversion                 containment=0.480 HIH_entry=0.480 LIHs=1.96
+  investment                              containment=1.000 HIH_entry=1.000 LIHs=1.72
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=1.96
+  loss_aversion_investment                containment=1.000 HIH_entry=1.000 LIHs=1.80
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=1.88
+  Overall containment: 0.591
+episode= 3100/6000 steps= 15500 epsilon=0.050 train_success_last100=0.620 replay=15500
+episode= 3200/6000 steps= 16000 epsilon=0.050 train_success_last100=0.550 replay=16000
+episode= 3300/6000 steps= 16500 epsilon=0.050 train_success_last100=0.710 replay=16500
+episode= 3400/6000 steps= 17000 epsilon=0.050 train_success_last100=0.650 replay=17000
+episode= 3500/6000 steps= 17500 epsilon=0.050 train_success_last100=0.620 replay=17500
+
+PDQN evaluation at episode 3500
+  random                                  containment=0.400 HIH_entry=0.440 LIHs=2.00
+  rational                                containment=0.280 HIH_entry=0.440 LIHs=1.92
+  weighting                               containment=0.360 HIH_entry=0.520 LIHs=1.92
+  loss_aversion                           containment=0.360 HIH_entry=0.440 LIHs=2.00
+  weighting_loss_aversion                 containment=0.560 HIH_entry=0.640 LIHs=1.88
+  investment                              containment=1.000 HIH_entry=1.000 LIHs=2.00
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=2.00
+  loss_aversion_investment                containment=1.000 HIH_entry=1.000 LIHs=2.00
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=2.00
+  Overall containment: 0.662
+  Saved best checkpoint: psro_results_full/round_02/pdqn/best_pdqn.pt
+episode= 3600/6000 steps= 18000 epsilon=0.050 train_success_last100=0.600 replay=18000
+episode= 3700/6000 steps= 18500 epsilon=0.050 train_success_last100=0.580 replay=18500
+episode= 3800/6000 steps= 19000 epsilon=0.050 train_success_last100=0.600 replay=19000
+episode= 3900/6000 steps= 19500 epsilon=0.050 train_success_last100=0.640 replay=19500
+episode= 4000/6000 steps= 20000 epsilon=0.050 train_success_last100=0.680 replay=20000
+
+PDQN evaluation at episode 4000
+  random                                  containment=0.320 HIH_entry=0.520 LIHs=2.00
+  rational                                containment=0.200 HIH_entry=0.400 LIHs=1.96
+  weighting                               containment=0.600 HIH_entry=0.840 LIHs=1.88
+  loss_aversion                           containment=0.320 HIH_entry=0.440 LIHs=1.92
+  weighting_loss_aversion                 containment=0.520 HIH_entry=0.520 LIHs=1.88
+  investment                              containment=0.960 HIH_entry=0.960 LIHs=2.00
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=2.00
+  loss_aversion_investment                containment=1.000 HIH_entry=1.000 LIHs=1.88
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=2.00
+  Overall containment: 0.658
+episode= 4100/6000 steps= 20500 epsilon=0.050 train_success_last100=0.660 replay=20000
+episode= 4200/6000 steps= 21000 epsilon=0.050 train_success_last100=0.780 replay=20000
+episode= 4300/6000 steps= 21500 epsilon=0.050 train_success_last100=0.680 replay=20000
+episode= 4400/6000 steps= 22000 epsilon=0.050 train_success_last100=0.700 replay=20000
+episode= 4500/6000 steps= 22500 epsilon=0.050 train_success_last100=0.720 replay=20000
+
+PDQN evaluation at episode 4500
+  random                                  containment=0.640 HIH_entry=0.760 LIHs=1.96
+  rational                                containment=0.320 HIH_entry=0.440 LIHs=1.92
+  weighting                               containment=0.480 HIH_entry=0.760 LIHs=1.96
+  loss_aversion                           containment=0.480 HIH_entry=0.480 LIHs=2.00
+  weighting_loss_aversion                 containment=0.360 HIH_entry=0.520 LIHs=1.92
+  investment                              containment=0.920 HIH_entry=0.920 LIHs=2.00
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=1.96
+  loss_aversion_investment                containment=0.960 HIH_entry=0.960 LIHs=2.00
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=2.00
+  Overall containment: 0.684
+  Saved best checkpoint: psro_results_full/round_02/pdqn/best_pdqn.pt
+episode= 4600/6000 steps= 23000 epsilon=0.050 train_success_last100=0.690 replay=20000
+episode= 4700/6000 steps= 23500 epsilon=0.050 train_success_last100=0.710 replay=20000
+episode= 4800/6000 steps= 24000 epsilon=0.050 train_success_last100=0.690 replay=20000
+episode= 4900/6000 steps= 24500 epsilon=0.050 train_success_last100=0.660 replay=20000
+episode= 5000/6000 steps= 25000 epsilon=0.050 train_success_last100=0.660 replay=20000
+
+PDQN evaluation at episode 5000
+  random                                  containment=0.440 HIH_entry=0.600 LIHs=2.00
+  rational                                containment=0.320 HIH_entry=0.480 LIHs=1.88
+  weighting                               containment=0.440 HIH_entry=0.720 LIHs=2.00
+  loss_aversion                           containment=0.320 HIH_entry=0.400 LIHs=2.00
+  weighting_loss_aversion                 containment=0.520 HIH_entry=0.560 LIHs=1.88
+  investment                              containment=0.960 HIH_entry=0.960 LIHs=1.92
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=1.92
+  loss_aversion_investment                containment=1.000 HIH_entry=1.000 LIHs=1.88
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=2.00
+  Overall containment: 0.667
+episode= 5100/6000 steps= 25500 epsilon=0.050 train_success_last100=0.730 replay=20000
+episode= 5200/6000 steps= 26000 epsilon=0.050 train_success_last100=0.660 replay=20000
+episode= 5300/6000 steps= 26500 epsilon=0.050 train_success_last100=0.580 replay=20000
+episode= 5400/6000 steps= 27000 epsilon=0.050 train_success_last100=0.670 replay=20000
+episode= 5500/6000 steps= 27500 epsilon=0.050 train_success_last100=0.670 replay=20000
+
+PDQN evaluation at episode 5500
+  random                                  containment=0.240 HIH_entry=0.480 LIHs=1.92
+  rational                                containment=0.280 HIH_entry=0.320 LIHs=1.84
+  weighting                               containment=0.520 HIH_entry=0.680 LIHs=1.84
+  loss_aversion                           containment=0.440 HIH_entry=0.560 LIHs=1.88
+  weighting_loss_aversion                 containment=0.520 HIH_entry=0.520 LIHs=1.92
+  investment                              containment=1.000 HIH_entry=1.000 LIHs=1.96
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=2.00
+  loss_aversion_investment                containment=1.000 HIH_entry=1.000 LIHs=1.92
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=1.96
+  Overall containment: 0.667
+episode= 5600/6000 steps= 28000 epsilon=0.050 train_success_last100=0.690 replay=20000
+episode= 5700/6000 steps= 28500 epsilon=0.050 train_success_last100=0.710 replay=20000
+episode= 5800/6000 steps= 29000 epsilon=0.050 train_success_last100=0.720 replay=20000
+episode= 5900/6000 steps= 29500 epsilon=0.050 train_success_last100=0.630 replay=20000
+episode= 6000/6000 steps= 30000 epsilon=0.050 train_success_last100=0.660 replay=20000
+
+PDQN evaluation at episode 6000
+  random                                  containment=0.320 HIH_entry=0.600 LIHs=2.00
+  rational                                containment=0.400 HIH_entry=0.600 LIHs=1.76
+  weighting                               containment=0.520 HIH_entry=0.680 LIHs=1.92
+  loss_aversion                           containment=0.400 HIH_entry=0.480 LIHs=1.88
+  weighting_loss_aversion                 containment=0.560 HIH_entry=0.600 LIHs=1.76
+  investment                              containment=0.960 HIH_entry=0.960 LIHs=1.96
+  weighting_investment                    containment=1.000 HIH_entry=1.000 LIHs=1.96
+  loss_aversion_investment                containment=1.000 HIH_entry=1.000 LIHs=1.96
+  weighting_loss_aversion_investment      containment=1.000 HIH_entry=1.000 LIHs=1.96
+  Overall containment: 0.684
+
+Training complete. Best: psro_results_full/round_02/pdqn/best_pdqn.pt; Final: psro_results_full/round_02/pdqn/final_pdqn.pt
+
+Defender policies: 6
+Uniform meta weights: dqn_r01=0.167, ddqn_r01=0.167, pdqn_r01=0.167, dqn_r02=0.167, ddqn_r02=0.167, pdqn_r02=0.167
+
+Attacker                              Expected mixture  Sampled mixture  Random defender
+random                                     0.499           0.435            0.200
+rational                                   0.458           0.470            0.135
+weighting                                  0.585           0.585            0.130
+loss_aversion                              0.487           0.545            0.170
+weighting_loss_aversion                    0.631           0.710            0.210
+investment                                 0.957           0.960            0.270
+weighting_investment                       0.994           0.985            0.380
+loss_aversion_investment                   0.977           0.990            0.370
+weighting_loss_aversion_investment         0.997           1.000            0.250
+Overall expected uniform containment: 0.732
+Overall sampled uniform containment:  0.742
+Overall random defender containment:  0.235
+Worst-attacker expected containment:  0.458
+Results saved to: psro_results_full/round_02/meta
+
+Defender policies: 6
+Uniform meta weights: dqn_r01=0.167, ddqn_r01=0.167, pdqn_r01=0.167, dqn_r02=0.167, ddqn_r02=0.167, pdqn_r02=0.167
+
+Attacker                              Expected mixture  Sampled mixture  Random defender
+random                                     0.499           0.435            0.200
+rational                                   0.458           0.470            0.135
+weighting                                  0.585           0.585            0.130
+loss_aversion                              0.487           0.545            0.170
+weighting_loss_aversion                    0.631           0.710            0.210
+investment                                 0.957           0.960            0.270
+weighting_investment                       0.994           0.985            0.380
+loss_aversion_investment                   0.977           0.990            0.370
+weighting_loss_aversion_investment         0.997           1.000            0.250
+Overall expected uniform containment: 0.732
+Overall sampled uniform containment:  0.742
+Overall random defender containment:  0.235
+Worst-attacker expected containment:  0.458
+Results saved to: psro_results_full

@@ -1,0 +1,4 @@
+policy,algorithm,checkpoint,probability
+dqn_r01,dqn,/Users/aaqilsheriff/Desktop/DM_Project_Run/psro_results_full/round_01/dqn/best_dqn.pt,0.3333333333333333
+ddqn_r01,ddqn,/Users/aaqilsheriff/Desktop/DM_Project_Run/psro_results_full/round_01/ddqn/best_ddqn.pt,0.3333333333333333
+pdqn_r01,pdqn,/Users/aaqilsheriff/Desktop/DM_Project_Run/psro_results_full/round_01/pdqn/best_pdqn.pt,0.3333333333333333

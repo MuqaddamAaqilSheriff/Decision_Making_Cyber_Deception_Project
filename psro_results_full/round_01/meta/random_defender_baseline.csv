@@ -1,0 +1,10 @@
+attacker,episodes,success_rate,entry_rate,average_reward,average_moves,average_lihs
+random,200.0,0.2,0.305,0.2,5.0,2.0
+rational,200.0,0.135,0.295,0.135,5.0,2.0
+weighting,200.0,0.13,0.255,0.13,5.0,2.0
+loss_aversion,200.0,0.17,0.345,0.17,5.0,2.0
+weighting_loss_aversion,200.0,0.21,0.355,0.21,5.0,2.0
+investment,200.0,0.27,0.27,0.27,5.0,2.0
+weighting_investment,200.0,0.38,0.38,0.38,5.0,2.0
+loss_aversion_investment,200.0,0.37,0.37,0.37,5.0,2.0
+weighting_loss_aversion_investment,200.0,0.25,0.25,0.25,5.0,2.0

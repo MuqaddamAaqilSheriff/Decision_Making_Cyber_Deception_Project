@@ -1,0 +1,49 @@
+{
+  "method": "one_sided_psro_inspired_fixed_attacker_population",
+  "meta_solver": "uniform_over_pure_defender_policies",
+  "attacker_training_mixture": "uniform",
+  "attacker_variants": [
+    "random",
+    "rational",
+    "weighting",
+    "loss_aversion",
+    "weighting_loss_aversion",
+    "investment",
+    "weighting_investment",
+    "loss_aversion_investment",
+    "weighting_loss_aversion_investment"
+  ],
+  "payoff_episodes_per_attacker": 200,
+  "mixture_episodes_per_attacker": 200,
+  "payoff_evaluation_seed_base": 7000000,
+  "mixture_evaluation_seed_base": 8000000,
+  "evaluation_random_network": false,
+  "game_settings": {
+    "max_steps": 5,
+    "lih_budget": 2,
+    "network_seed": 1000,
+    "vary_network": false,
+    "loss_aversion_lambda": 2.0,
+    "controlled_investment": null
+  },
+  "policies": [
+    {
+      "name": "dqn_r01",
+      "algorithm": "dqn",
+      "checkpoint": "/Users/aaqilsheriff/Desktop/DM_Project_Run/psro_results_full/round_01/dqn/best_dqn.pt",
+      "weight": 0.3333333333333333
+    },
+    {
+      "name": "ddqn_r01",
+      "algorithm": "ddqn",
+      "checkpoint": "/Users/aaqilsheriff/Desktop/DM_Project_Run/psro_results_full/round_01/ddqn/best_ddqn.pt",
+      "weight": 0.3333333333333333
+    },
+    {
+      "name": "pdqn_r01",
+      "algorithm": "pdqn",
+      "checkpoint": "/Users/aaqilsheriff/Desktop/DM_Project_Run/psro_results_full/round_01/pdqn/best_pdqn.pt",
+      "weight": 0.3333333333333333
+    }
+  ]
+}
